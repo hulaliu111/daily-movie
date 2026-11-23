@@ -21,8 +21,8 @@ const MOVIES = [
       "剧情"
     ],
     "douban_rating": 9.7,
-    "douban_votes": "3365202人评价",
-    "tmdb_rating": 8.734,
+    "douban_votes": "3367472人评价",
+    "tmdb_rating": 8.7,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "希望让人自由。",
@@ -53,8 +53,8 @@ const MOVIES = [
       "同性"
     ],
     "douban_rating": 9.6,
-    "douban_votes": "2466119人评价",
-    "tmdb_rating": 8.085,
+    "douban_votes": "2467721人评价",
+    "tmdb_rating": 8.1,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "风华绝代。",
@@ -85,7 +85,7 @@ const MOVIES = [
       "灾难"
     ],
     "douban_rating": 9.5,
-    "douban_votes": "2543714人评价",
+    "douban_votes": "2545269人评价",
     "tmdb_rating": 7.9,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -107,16 +107,16 @@ const MOVIES = [
       "汤姆·汉克斯",
       "罗宾·怀特",
       "加里·西尼斯",
-      "莎莉·菲尔德",
       "麦凯尔泰·威廉逊",
-      "迈克尔·康纳·汉弗莱斯"
+      "莎莉·菲尔德",
+      "山姆·安德森"
     ],
     "genres": [
       "剧情",
       "爱情"
     ],
     "douban_rating": 9.5,
-    "douban_votes": "2469135人评价",
+    "douban_votes": "2470444人评价",
     "tmdb_rating": 8.462,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -148,8 +148,8 @@ const MOVIES = [
       "奇幻"
     ],
     "douban_rating": 9.4,
-    "douban_votes": "2582183人评价",
-    "tmdb_rating": 8.536,
+    "douban_votes": "2583662人评价",
+    "tmdb_rating": 8.537,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "最好的宫崎骏，最好的久石让。",
@@ -180,7 +180,7 @@ const MOVIES = [
       "冒险"
     ],
     "douban_rating": 9.4,
-    "douban_votes": "2240599人评价",
+    "douban_votes": "2242624人评价",
     "tmdb_rating": 8.5,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -213,8 +213,8 @@ const MOVIES = [
       "战争"
     ],
     "douban_rating": 9.5,
-    "douban_votes": "1505652人评价",
-    "tmdb_rating": 8.4,
+    "douban_votes": "1506527人评价",
+    "tmdb_rating": 8.434,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "最美的谎言。",
@@ -245,7 +245,7 @@ const MOVIES = [
       "犯罪"
     ],
     "douban_rating": 9.4,
-    "douban_votes": "2587446人评价",
+    "douban_votes": "2588629人评价",
     "tmdb_rating": 8.288,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -278,7 +278,7 @@ const MOVIES = [
       "冒险"
     ],
     "douban_rating": 9.4,
-    "douban_votes": "2368802人评价",
+    "douban_votes": "2370252人评价",
     "tmdb_rating": 8.373,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -309,7 +309,7 @@ const MOVIES = [
       "科幻"
     ],
     "douban_rating": 9.4,
-    "douban_votes": "2063663人评价",
+    "douban_votes": "2065290人评价",
     "tmdb_rating": 8.161,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -341,7 +341,7 @@ const MOVIES = [
       "战争"
     ],
     "douban_rating": 9.5,
-    "douban_votes": "1266175人评价",
+    "douban_votes": "1266962人评价",
     "tmdb_rating": 8.57,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -371,7 +371,7 @@ const MOVIES = [
       "剧情"
     ],
     "douban_rating": 9.4,
-    "douban_votes": "1565191人评价",
+    "douban_votes": "1565905人评价",
     "tmdb_rating": 8.007,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -402,7 +402,7 @@ const MOVIES = [
       "音乐"
     ],
     "douban_rating": 9.3,
-    "douban_votes": "1911484人评价",
+    "douban_votes": "1914255人评价",
     "tmdb_rating": 8.232,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -434,7 +434,7 @@ const MOVIES = [
       "冒险"
     ],
     "douban_rating": 9.3,
-    "douban_votes": "2369837人评价",
+    "douban_votes": "2371556人评价",
     "tmdb_rating": 7.765,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -467,8 +467,8 @@ const MOVIES = [
       "歌舞"
     ],
     "douban_rating": 9.2,
-    "douban_votes": "2111604人评价",
-    "tmdb_rating": 8.008,
+    "douban_votes": "2112686人评价",
+    "tmdb_rating": 8.006,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "英俊版憨豆，高情商版谢耳朵。",
@@ -499,7 +499,7 @@ const MOVIES = [
       "冒险"
     ],
     "douban_rating": 9.3,
-    "douban_votes": "1532035人评价",
+    "douban_votes": "1532923人评价",
     "tmdb_rating": 8.129,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -530,8 +530,8 @@ const MOVIES = [
       "音乐"
     ],
     "douban_rating": 9.3,
-    "douban_votes": "1498054人评价",
-    "tmdb_rating": 7.745,
+    "douban_votes": "1498914人评价",
+    "tmdb_rating": 7.746,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "天籁一般的童声，是最接近上帝的存在。",
@@ -562,7 +562,7 @@ const MOVIES = [
       "惊悚"
     ],
     "douban_rating": 9.3,
-    "douban_votes": "1595764人评价",
+    "douban_votes": "1596731人评价",
     "tmdb_rating": 7.8,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -595,8 +595,8 @@ const MOVIES = [
       "惊悚"
     ],
     "douban_rating": 9.6,
-    "douban_votes": "769431人评价",
-    "tmdb_rating": 8.212,
+    "douban_votes": "770380人评价",
+    "tmdb_rating": 8.207,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "比利·怀德满分作品。",
@@ -628,7 +628,7 @@ const MOVIES = [
       "音乐"
     ],
     "douban_rating": 9.1,
-    "douban_votes": "2039401人评价",
+    "douban_votes": "2041131人评价",
     "tmdb_rating": 8.207,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -661,8 +661,8 @@ const MOVIES = [
       "古装"
     ],
     "douban_rating": 9.2,
-    "douban_votes": "1737243人评价",
-    "tmdb_rating": 7.746,
+    "douban_votes": "1738051人评价",
+    "tmdb_rating": 7.7,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "一生所爱。",
@@ -691,8 +691,8 @@ const MOVIES = [
       "剧情"
     ],
     "douban_rating": 9.3,
-    "douban_votes": "1050677人评价",
-    "tmdb_rating": 8.159,
+    "douban_votes": "1051184人评价",
+    "tmdb_rating": 8.2,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "我们一路奋战不是为了改变世界，而是为了不让世界改变我们。",
@@ -722,8 +722,8 @@ const MOVIES = [
       "喜剧"
     ],
     "douban_rating": 9.3,
-    "douban_votes": "1321708人评价",
-    "tmdb_rating": 8.273,
+    "douban_votes": "1322606人评价",
+    "tmdb_rating": 8.274,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "满满温情的高雅喜剧。",
@@ -753,7 +753,7 @@ const MOVIES = [
       "犯罪"
     ],
     "douban_rating": 9.3,
-    "douban_votes": "1129862人评价",
+    "douban_votes": "1130710人评价",
     "tmdb_rating": 8.7,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -784,7 +784,7 @@ const MOVIES = [
       "冒险"
     ],
     "douban_rating": 9.2,
-    "douban_votes": "1456011人评价",
+    "douban_votes": "1457268人评价",
     "tmdb_rating": 7.905,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -816,8 +816,8 @@ const MOVIES = [
       "历史"
     ],
     "douban_rating": 9.3,
-    "douban_votes": "1050117人评价",
-    "tmdb_rating": 7.589,
+    "douban_votes": "1050785人评价",
+    "tmdb_rating": 7.59,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "“不要跟我比惨，我比你更惨”再适合这部电影不过了。",
@@ -848,7 +848,7 @@ const MOVIES = [
       "家庭"
     ],
     "douban_rating": 9.1,
-    "douban_votes": "1713932人评价",
+    "douban_votes": "1714689人评价",
     "tmdb_rating": 7.885,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -880,7 +880,7 @@ const MOVIES = [
       "冒险"
     ],
     "douban_rating": 9.2,
-    "douban_votes": "1433399人评价",
+    "douban_votes": "1434138人评价",
     "tmdb_rating": 8.07,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -912,8 +912,8 @@ const MOVIES = [
       "家庭"
     ],
     "douban_rating": 9.3,
-    "douban_votes": "989972人评价",
-    "tmdb_rating": 8.261,
+    "douban_votes": "990552人评价",
+    "tmdb_rating": 8.248,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "张艺谋最好的电影。",
@@ -944,8 +944,8 @@ const MOVIES = [
       "爱情"
     ],
     "douban_rating": 9.1,
-    "douban_votes": "2083891人评价",
-    "tmdb_rating": 8.022,
+    "douban_votes": "2085114人评价",
+    "tmdb_rating": 8.019,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "真正的幸福是来自内心深处。",
@@ -978,7 +978,7 @@ const MOVIES = [
       "惊悚"
     ],
     "douban_rating": 9.2,
-    "douban_votes": "1218839人评价",
+    "douban_votes": "1219583人评价",
     "tmdb_rating": 8.54,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -1011,8 +1011,8 @@ const MOVIES = [
       "冒险"
     ],
     "douban_rating": 9.3,
-    "douban_votes": "928773人评价",
-    "tmdb_rating": 8.507,
+    "douban_votes": "929431人评价",
+    "tmdb_rating": 8.509,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "史诗的终章。",
@@ -1042,7 +1042,7 @@ const MOVIES = [
       "喜剧"
     ],
     "douban_rating": 9.0,
-    "douban_votes": "2390851人评价",
+    "douban_votes": "2392173人评价",
     "tmdb_rating": 8.207,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -1075,8 +1075,8 @@ const MOVIES = [
       "战争"
     ],
     "douban_rating": 9.3,
-    "douban_votes": "813955人评价",
-    "tmdb_rating": 7.901,
+    "douban_votes": "814617人评价",
+    "tmdb_rating": 7.9,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "Tomorrow is another day.",
@@ -1108,8 +1108,8 @@ const MOVIES = [
       "西部"
     ],
     "douban_rating": 9.0,
-    "douban_votes": "1951109人评价",
-    "tmdb_rating": 7.759,
+    "douban_votes": "1952207人评价",
+    "tmdb_rating": 7.7,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "你给我翻译翻译，神马叫做TMD的惊喜。",
@@ -1141,7 +1141,7 @@ const MOVIES = [
       "冒险"
     ],
     "douban_rating": 9.1,
-    "douban_votes": "1528538人评价",
+    "douban_votes": "1529383人评价",
     "tmdb_rating": 7.96,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -1174,8 +1174,8 @@ const MOVIES = [
       "冒险"
     ],
     "douban_rating": 9.1,
-    "douban_votes": "1321897人评价",
-    "tmdb_rating": 8.392,
+    "douban_votes": "1322910人评价",
+    "tmdb_rating": 8.391,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "带着心爱的人在天空飞翔。",
@@ -1206,7 +1206,7 @@ const MOVIES = [
       "家庭"
     ],
     "douban_rating": 9.3,
-    "douban_votes": "809646人评价",
+    "douban_votes": "810619人评价",
     "tmdb_rating": 7.27,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -1236,8 +1236,8 @@ const MOVIES = [
       "剧情"
     ],
     "douban_rating": 9.4,
-    "douban_votes": "593234人评价",
-    "tmdb_rating": 8.577,
+    "douban_votes": "593831人评价",
+    "tmdb_rating": 8.578,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "1957年的理想主义。",
@@ -1266,8 +1266,8 @@ const MOVIES = [
       "剧情"
     ],
     "douban_rating": 9.3,
-    "douban_votes": "789750人评价",
-    "tmdb_rating": 8.399,
+    "douban_votes": "790234人评价",
+    "tmdb_rating": 8.385,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "受过伤害的人总是笑得最开心，因为他们不愿意让身边的人承受一样的痛苦。",
@@ -1298,7 +1298,7 @@ const MOVIES = [
       "剧情"
     ],
     "douban_rating": 9.1,
-    "douban_votes": "1238859人评价",
+    "douban_votes": "1239968人评价",
     "tmdb_rating": 7.978,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -1330,7 +1330,7 @@ const MOVIES = [
       "冒险"
     ],
     "douban_rating": 9.2,
-    "douban_votes": "1026577人评价",
+    "douban_votes": "1027102人评价",
     "tmdb_rating": 7.971,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -1361,8 +1361,8 @@ const MOVIES = [
       "喜剧"
     ],
     "douban_rating": 9.3,
-    "douban_votes": "730370人评价",
-    "tmdb_rating": 8.2,
+    "douban_votes": "730853人评价",
+    "tmdb_rating": 8.203,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "对敌人的仁慈，就是对自己残忍。",
@@ -1394,8 +1394,8 @@ const MOVIES = [
       "家庭"
     ],
     "douban_rating": 9.0,
-    "douban_votes": "1775377人评价",
-    "tmdb_rating": 7.868,
+    "douban_votes": "1776442人评价",
+    "tmdb_rating": 7.867,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "你不是在为你一个人战斗，你要让千千万万的女性看到女生并不是只能相夫教子。",
@@ -1426,8 +1426,8 @@ const MOVIES = [
       "冒险"
     ],
     "douban_rating": 9.1,
-    "douban_votes": "1511649人评价",
-    "tmdb_rating": 7.418,
+    "douban_votes": "1512364人评价",
+    "tmdb_rating": 7.419,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "瑰丽壮观、无人能及的冒险之旅。",
@@ -1456,8 +1456,8 @@ const MOVIES = [
       "剧情"
     ],
     "douban_rating": 9.2,
-    "douban_votes": "907207人评价",
-    "tmdb_rating": 8.3,
+    "douban_votes": "907992人评价",
+    "tmdb_rating": 8.294,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "当一个死水般的体制内出现一个活跃的变数时，所有的腐臭都站在了光明的对面。",
@@ -1489,8 +1489,8 @@ const MOVIES = [
       "冒险"
     ],
     "douban_rating": 9.2,
-    "douban_votes": "875349人评价",
-    "tmdb_rating": 8.433,
+    "douban_votes": "875990人评价",
+    "tmdb_rating": 8.434,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "承前启后的史诗篇章。",
@@ -1522,8 +1522,8 @@ const MOVIES = [
       "音乐"
     ],
     "douban_rating": 9.3,
-    "douban_votes": "765448人评价",
-    "tmdb_rating": 8.368,
+    "douban_votes": "766135人评价",
+    "tmdb_rating": 8.369,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 48 名，评分 9.3。",
@@ -1555,8 +1555,8 @@ const MOVIES = [
       "音乐"
     ],
     "douban_rating": 8.9,
-    "douban_votes": "1929701人评价",
-    "tmdb_rating": 8.224,
+    "douban_votes": "1931119人评价",
+    "tmdb_rating": 8.223,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "去除成见，需要勇气。",
@@ -1588,8 +1588,8 @@ const MOVIES = [
       "古装"
     ],
     "douban_rating": 9.0,
-    "douban_votes": "1390521人评价",
-    "tmdb_rating": 7.535,
+    "douban_votes": "1391185人评价",
+    "tmdb_rating": 7.528,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 50 名，评分 9.0。",
@@ -1618,7 +1618,7 @@ const MOVIES = [
       "剧情"
     ],
     "douban_rating": 9.1,
-    "douban_votes": "1178807人评价",
+    "douban_votes": "1179373人评价",
     "tmdb_rating": 8.131,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -1648,7 +1648,7 @@ const MOVIES = [
       "剧情"
     ],
     "douban_rating": 9.1,
-    "douban_votes": "1041735人评价",
+    "douban_votes": "1042377人评价",
     "tmdb_rating": 7.787,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -1680,8 +1680,8 @@ const MOVIES = [
       "古装"
     ],
     "douban_rating": 9.4,
-    "douban_votes": "521071人评价",
-    "tmdb_rating": 7.737,
+    "douban_votes": "521389人评价",
+    "tmdb_rating": 7.74,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 53 名，评分 9.4。",
@@ -1711,8 +1711,8 @@ const MOVIES = [
       "科幻"
     ],
     "douban_rating": 9.1,
-    "douban_votes": "971440人评价",
-    "tmdb_rating": 8.263,
+    "douban_votes": "972070人评价",
+    "tmdb_rating": 8.264,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 54 名，评分 9.1。",
@@ -1744,8 +1744,8 @@ const MOVIES = [
       "冒险"
     ],
     "douban_rating": 9.1,
-    "douban_votes": "980272人评价",
-    "tmdb_rating": 8.451,
+    "douban_votes": "980988人评价",
+    "tmdb_rating": 8.5,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 55 名，评分 9.1。",
@@ -1775,8 +1775,8 @@ const MOVIES = [
       "犯罪"
     ],
     "douban_rating": 9.3,
-    "douban_votes": "655480人评价",
-    "tmdb_rating": 8.573,
+    "douban_votes": "656057人评价",
+    "tmdb_rating": 8.6,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 56 名，评分 9.3。",
@@ -1807,8 +1807,8 @@ const MOVIES = [
       "爱情"
     ],
     "douban_rating": 9.1,
-    "douban_votes": "1063891人评价",
-    "tmdb_rating": 7.9,
+    "douban_votes": "1064377人评价",
+    "tmdb_rating": 7.891,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 57 名，评分 9.1。",
@@ -1839,7 +1839,7 @@ const MOVIES = [
       "歌舞"
     ],
     "douban_rating": 9.1,
-    "douban_votes": "979203人评价",
+    "douban_votes": "979802人评价",
     "tmdb_rating": 8.25,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -1870,8 +1870,8 @@ const MOVIES = [
       "爱情"
     ],
     "douban_rating": 9.2,
-    "douban_votes": "753532人评价",
-    "tmdb_rating": 8.432,
+    "douban_votes": "753959人评价",
+    "tmdb_rating": 8.4,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 59 名，评分 9.2。",
@@ -1901,8 +1901,8 @@ const MOVIES = [
       "家庭"
     ],
     "douban_rating": 9.2,
-    "douban_votes": "745452人评价",
-    "tmdb_rating": 7.615,
+    "douban_votes": "746046人评价",
+    "tmdb_rating": 7.622,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 60 名，评分 9.2。",
@@ -1931,8 +1931,8 @@ const MOVIES = [
       "剧情"
     ],
     "douban_rating": 9.2,
-    "douban_votes": "666996人评价",
-    "tmdb_rating": 7.8,
+    "douban_votes": "667443人评价",
+    "tmdb_rating": 7.801,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "电影的现实意义大过电影本身。",
@@ -1963,7 +1963,7 @@ const MOVIES = [
       "奇幻"
     ],
     "douban_rating": 9.0,
-    "douban_votes": "1124191人评价",
+    "douban_votes": "1124847人评价",
     "tmdb_rating": 7.607,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -1996,7 +1996,7 @@ const MOVIES = [
       "惊悚"
     ],
     "douban_rating": 9.0,
-    "douban_votes": "1000101人评价",
+    "douban_votes": "1000723人评价",
     "tmdb_rating": 8.437,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -2027,8 +2027,8 @@ const MOVIES = [
       "剧情"
     ],
     "douban_rating": 9.1,
-    "douban_votes": "865338人评价",
-    "tmdb_rating": 7.854,
+    "douban_votes": "865862人评价",
+    "tmdb_rating": 7.9,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 64 名，评分 9.1。",
@@ -2058,7 +2058,7 @@ const MOVIES = [
       "战争"
     ],
     "douban_rating": 9.2,
-    "douban_votes": "653320人评价",
+    "douban_votes": "653686人评价",
     "tmdb_rating": 7.817,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -2091,13 +2091,13 @@ const MOVIES = [
       "奇幻"
     ],
     "douban_rating": 8.9,
-    "douban_votes": "1373536人评价",
-    "tmdb_rating": 7.525,
+    "douban_votes": "1374454人评价",
+    "tmdb_rating": 7.526,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "警恶惩奸，维护世界和平这个任务就交给你了，好吗？",
     "poster": "posters/douban-1291543.jpg",
-    "overview": "20世纪40年代的上海，街头混混阿星自小受尽欺辱，一心想加入横行上海的黑道势力“斧头帮”，借此出人头地。一次，他假冒斧头帮成员来到贫民社区“猪笼城寨”敲诈居民，却阴差阳错招来了真正的斧头帮。谁也没有想到，这个看似破败的城寨其实卧虎藏龙，除了脾气火爆的包租婆和看似懦弱的包租公，居民中还隐藏着多位身怀绝技的武林高手。原本只想借斧头帮之名谋取好处的阿星，也因此被卷入斧头帮与猪笼城寨之间不断升级的冲突，并开始面对自己究竟要成为怎样的人……",
+    "overview": "在这部由香港喜剧传奇人物周星驰执导的荒诞搞笑大片中，武术混战与《乐一通》式的奇思妙想碰撞出火花。周星驰以其亲和力十足的普通人魅力，饰演了阿星——一个游手好闲、梦想加入黑帮的小混混。故事发生在革命前的上海，当阿星卷入斧头帮与一栋廉租公寓楼里古怪居民之间的战争后，他的命运逐渐揭晓。而这些居民竟是深藏不露的强大对手。影片中有跳着踢踏舞的黑帮分子、众多武术偶像，以及一场直冲云霄的高潮大战。周星驰与传奇动作指导袁和平联手，将所有这些元素乃至更多惊喜融入这部令人拍案叫绝的作品中，使其在香港及国际上都取得了巨大成功。[CC]",
     "douban_url": "https://movie.douban.com/subject/1291543/",
     "tmdb_id": 9470
   },
@@ -2122,8 +2122,8 @@ const MOVIES = [
       "冒险"
     ],
     "douban_rating": 9.0,
-    "douban_votes": "991114人评价",
-    "tmdb_rating": 8.081,
+    "douban_votes": "991831人评价",
+    "tmdb_rating": 8.1,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "10年的完美句点。",
@@ -2154,8 +2154,8 @@ const MOVIES = [
       "犯罪"
     ],
     "douban_rating": 9.1,
-    "douban_votes": "692128人评价",
-    "tmdb_rating": 8.093,
+    "douban_votes": "692634人评价",
+    "tmdb_rating": 8.092,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 68 名，评分 9.1。",
@@ -2185,8 +2185,8 @@ const MOVIES = [
       "爱情"
     ],
     "douban_rating": 8.9,
-    "douban_votes": "1352821人评价",
-    "tmdb_rating": 7.82,
+    "douban_votes": "1354097人评价",
+    "tmdb_rating": 7.833,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 69 名，评分 8.9。",
@@ -2218,7 +2218,7 @@ const MOVIES = [
       "歌舞"
     ],
     "douban_rating": 9.1,
-    "douban_votes": "697667人评价",
+    "douban_votes": "698117人评价",
     "tmdb_rating": 7.727,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -2249,8 +2249,8 @@ const MOVIES = [
       "悬疑"
     ],
     "douban_rating": 9.2,
-    "douban_votes": "642700人评价",
-    "tmdb_rating": 8.039,
+    "douban_votes": "643074人评价",
+    "tmdb_rating": 8.038,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "别样人生。",
@@ -2280,7 +2280,7 @@ const MOVIES = [
       "冒险"
     ],
     "douban_rating": 9.0,
-    "douban_votes": "913189人评价",
+    "douban_votes": "913943人评价",
     "tmdb_rating": 8.0,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -2312,7 +2312,7 @@ const MOVIES = [
       "冒险"
     ],
     "douban_rating": 8.8,
-    "douban_votes": "1609672人评价",
+    "douban_votes": "1610391人评价",
     "tmdb_rating": 7.612,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -2344,8 +2344,8 @@ const MOVIES = [
       "情色"
     ],
     "douban_rating": 8.9,
-    "douban_votes": "1110255人评价",
-    "tmdb_rating": 7.574,
+    "douban_votes": "1110756人评价",
+    "tmdb_rating": 7.575,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 74 名，评分 8.9。",
@@ -2377,8 +2377,8 @@ const MOVIES = [
       "惊悚"
     ],
     "douban_rating": 8.8,
-    "douban_votes": "1466491人评价",
-    "tmdb_rating": 8.067,
+    "douban_votes": "1467243人评价",
+    "tmdb_rating": 8.066,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "你以为你以为的就是你以为的。",
@@ -2408,8 +2408,8 @@ const MOVIES = [
       "战争"
     ],
     "douban_rating": 9.1,
-    "douban_votes": "741756人评价",
-    "tmdb_rating": 8.2,
+    "douban_votes": "742171人评价",
+    "tmdb_rating": 8.236,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 76 名，评分 9.1。",
@@ -2440,8 +2440,8 @@ const MOVIES = [
       "惊悚"
     ],
     "douban_rating": 8.9,
-    "douban_votes": "1036336人评价",
-    "tmdb_rating": 8.3,
+    "douban_votes": "1037108人评价",
+    "tmdb_rating": 8.346,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 77 名，评分 8.9。",
@@ -2472,8 +2472,8 @@ const MOVIES = [
       "家庭"
     ],
     "douban_rating": 9.2,
-    "douban_votes": "478054人评价",
-    "tmdb_rating": 7.9,
+    "douban_votes": "478428人评价",
+    "tmdb_rating": 7.869,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 78 名，评分 9.2。",
@@ -2504,7 +2504,7 @@ const MOVIES = [
       "历史"
     ],
     "douban_rating": 9.3,
-    "douban_votes": "395918人评价",
+    "douban_votes": "396727人评价",
     "tmdb_rating": 8.054,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -2537,8 +2537,8 @@ const MOVIES = [
       "惊悚"
     ],
     "douban_rating": 8.9,
-    "douban_votes": "1090233人评价",
-    "tmdb_rating": 7.577,
+    "douban_votes": "1090868人评价",
+    "tmdb_rating": 7.6,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "人的命运被自己瞬间的抉择改变。",
@@ -2569,8 +2569,8 @@ const MOVIES = [
       "冒险"
     ],
     "douban_rating": 8.9,
-    "douban_votes": "1107394人评价",
-    "tmdb_rating": 8.026,
+    "douban_votes": "1108118人评价",
+    "tmdb_rating": 8.025,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "小清新的故事里注入了大历史的情怀。",
@@ -2599,7 +2599,7 @@ const MOVIES = [
       "剧情"
     ],
     "douban_rating": 9.1,
-    "douban_votes": "614759人评价",
+    "douban_votes": "615024人评价",
     "tmdb_rating": 8.401,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -2631,7 +2631,7 @@ const MOVIES = [
       "惊悚"
     ],
     "douban_rating": 8.9,
-    "douban_votes": "1137065人评价",
+    "douban_votes": "1137858人评价",
     "tmdb_rating": 8.195,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -2661,7 +2661,7 @@ const MOVIES = [
       "剧情"
     ],
     "douban_rating": 9.0,
-    "douban_votes": "832325人评价",
+    "douban_votes": "832894人评价",
     "tmdb_rating": 8.169,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -2694,8 +2694,8 @@ const MOVIES = [
       "惊悚"
     ],
     "douban_rating": 8.9,
-    "douban_votes": "985482人评价",
-    "tmdb_rating": 8.2,
+    "douban_votes": "986105人评价",
+    "tmdb_rating": 8.213,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "孪生蝙蝠侠大战克隆金刚狼。",
@@ -2726,7 +2726,7 @@ const MOVIES = [
       "犯罪"
     ],
     "douban_rating": 8.9,
-    "douban_votes": "981969人评价",
+    "douban_votes": "982749人评价",
     "tmdb_rating": 8.48,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -2735,37 +2735,6 @@ const MOVIES = [
     "overview": "由序幕、尾声及三个独立又环环相扣的故事构成。早餐店两名劫匪打劫时，偶遇黑道打手朱尔斯与文森特；文森特奉命陪伴老大马沙的妻子，深陷诱惑困境；拳击手布奇因祖传金表，和马沙结下恩怨。",
     "douban_url": "https://movie.douban.com/subject/1291832/",
     "tmdb_id": 680
-  },
-  {
-    "id": "douban-1296996",
-    "title": "哈利·波特与密室",
-    "title_en": "Harry Potter and the Chamber of Secrets",
-    "year": "2002",
-    "directors": [
-      "克里斯·哥伦布"
-    ],
-    "actors": [
-      "丹尼尔·雷德克里夫",
-      "鲁伯特·格林特",
-      "艾玛·沃森",
-      "肯尼思·布拉纳",
-      "托比·琼斯",
-      "罗彼·考特拉尼"
-    ],
-    "genres": [
-      "奇幻",
-      "冒险"
-    ],
-    "douban_rating": 8.9,
-    "douban_votes": "940544人评价",
-    "tmdb_rating": 7.71,
-    "rt_tomatometer": null,
-    "rt_audience": null,
-    "reason": "豆瓣 Top 250 第 87 名，评分 8.9。",
-    "poster": "posters/douban-1296996.jpg",
-    "overview": "暑假期间，家养小精灵多比突然出现在哈利面前，警告他不要返回霍格沃茨，否则将面临巨大的危险。哈利没有听从劝告，仍与罗恩、赫敏开始了第二学年的生活。然而不久后，学校接连发生离奇的石化事件，墙上还出现了“密室已经被打开”的警告，而哈利也开始听见一种只有自己能够听到的神秘声音。传说霍格沃茨创办人之一萨拉查·斯莱特林曾在学校中留下一个密室，只有他的继承人才能开启。由于哈利意外展现出与蛇交流的能力，越来越多的人开始怀疑他与事件有关。为了查明真相，哈利、罗恩和赫敏开始追查密室以及霍格沃茨五十年前的一段往事……",
-    "douban_url": "https://movie.douban.com/subject/1296996/",
-    "tmdb_id": 672
   },
   {
     "id": "douban-1292434",
@@ -2789,15 +2758,46 @@ const MOVIES = [
       "家庭"
     ],
     "douban_rating": 9.1,
-    "douban_votes": "535231人评价",
-    "tmdb_rating": 8.0,
+    "douban_votes": "535953人评价",
+    "tmdb_rating": 7.962,
     "rt_tomatometer": null,
     "rt_audience": null,
-    "reason": "豆瓣 Top 250 第 88 名，评分 9.1。",
+    "reason": "豆瓣 Top 250 第 87 名，评分 9.1。",
     "poster": "posters/douban-1292434.jpg",
     "overview": "已故台湾电影大师杨德昌执导的非凡之作，在国际上广受赞誉。影片以一场婚礼开始，以一场葬礼结束，跟随台北一个中产阶级家庭度过了一年的时光。无论是记述中年父亲NJ与旧情人试探性的情感波动，还是早熟的小儿子洋洋用他心爱的相机试图捕捉现实的努力，导演都以充满慈悲的明晰感，为每一帧精美的画面注入了深意。这部温暖、辽阔而迷人的亲密史诗，无疑是二十一世纪无可争议的杰作之一。",
     "douban_url": "https://movie.douban.com/subject/1292434/",
     "tmdb_id": 25538
+  },
+  {
+    "id": "douban-1296996",
+    "title": "哈利·波特与密室",
+    "title_en": "Harry Potter and the Chamber of Secrets",
+    "year": "2002",
+    "directors": [
+      "克里斯·哥伦布"
+    ],
+    "actors": [
+      "丹尼尔·雷德克里夫",
+      "鲁伯特·格林特",
+      "艾玛·沃森",
+      "肯尼思·布拉纳",
+      "托比·琼斯",
+      "罗彼·考特拉尼"
+    ],
+    "genres": [
+      "奇幻",
+      "冒险"
+    ],
+    "douban_rating": 8.9,
+    "douban_votes": "941319人评价",
+    "tmdb_rating": 7.709,
+    "rt_tomatometer": null,
+    "rt_audience": null,
+    "reason": "豆瓣 Top 250 第 88 名，评分 8.9。",
+    "poster": "posters/douban-1296996.jpg",
+    "overview": "暑假期间，家养小精灵多比突然出现在哈利面前，警告他不要返回霍格沃茨，否则将面临巨大的危险。哈利没有听从劝告，仍与罗恩、赫敏开始了第二学年的生活。然而不久后，学校接连发生离奇的石化事件，墙上还出现了“密室已经被打开”的警告，而哈利也开始听见一种只有自己能够听到的神秘声音。传说霍格沃茨创办人之一萨拉查·斯莱特林曾在学校中留下一个密室，只有他的继承人才能开启。由于哈利意外展现出与蛇交流的能力，越来越多的人开始怀疑他与事件有关。为了查明真相，哈利、罗恩和赫敏开始追查密室以及霍格沃茨五十年前的一段往事……",
+    "douban_url": "https://movie.douban.com/subject/1296996/",
+    "tmdb_id": 672
   },
   {
     "id": "douban-5322596",
@@ -2819,8 +2819,8 @@ const MOVIES = [
       "剧情"
     ],
     "douban_rating": 9.0,
-    "douban_votes": "740263人评价",
-    "tmdb_rating": 7.625,
+    "douban_votes": "740868人评价",
+    "tmdb_rating": 7.629,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "穷尽一生，我们要学会的，不过是彼此拥抱。",
@@ -2851,8 +2851,8 @@ const MOVIES = [
       "爱情"
     ],
     "douban_rating": 8.8,
-    "douban_votes": "1120824人评价",
-    "tmdb_rating": 7.4,
+    "douban_votes": "1121468人评价",
+    "tmdb_rating": 7.3,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 90 名，评分 8.8。",
@@ -2883,7 +2883,7 @@ const MOVIES = [
       "惊悚"
     ],
     "douban_rating": 8.9,
-    "douban_votes": "974415人评价",
+    "douban_votes": "975173人评价",
     "tmdb_rating": 7.181,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -2917,8 +2917,8 @@ const MOVIES = [
       "惊悚"
     ],
     "douban_rating": 8.9,
-    "douban_votes": "858097人评价",
-    "tmdb_rating": 8.066,
+    "douban_votes": "858744人评价",
+    "tmdb_rating": 8.065,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 92 名，评分 8.9。",
@@ -2949,8 +2949,8 @@ const MOVIES = [
       "爱情"
     ],
     "douban_rating": 9.3,
-    "douban_votes": "355396人评价",
-    "tmdb_rating": 8.287,
+    "douban_votes": "355677人评价",
+    "tmdb_rating": 8.3,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 93 名，评分 9.3。",
@@ -2981,8 +2981,8 @@ const MOVIES = [
       "奇幻"
     ],
     "douban_rating": 8.9,
-    "douban_votes": "989927人评价",
-    "tmdb_rating": 7.838,
+    "douban_votes": "990459人评价",
+    "tmdb_rating": 7.839,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 94 名，评分 8.9。",
@@ -3011,8 +3011,8 @@ const MOVIES = [
       "同性"
     ],
     "douban_rating": 9.0,
-    "douban_votes": "721796人评价",
-    "tmdb_rating": 7.6,
+    "douban_votes": "722147人评价",
+    "tmdb_rating": 7.593,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 95 名，评分 9.0。",
@@ -3041,8 +3041,8 @@ const MOVIES = [
       "纪录片"
     ],
     "douban_rating": 9.3,
-    "douban_votes": "386747人评价",
-    "tmdb_rating": 8.0,
+    "douban_votes": "386864人评价",
+    "tmdb_rating": 7.953,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "海豚的微笑，是世界上最高明的伪装。",
@@ -3072,8 +3072,8 @@ const MOVIES = [
       "剧情"
     ],
     "douban_rating": 9.1,
-    "douban_votes": "482762人评价",
-    "tmdb_rating": 8.364,
+    "douban_votes": "483067人评价",
+    "tmdb_rating": 8.366,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 97 名，评分 9.1。",
@@ -3105,7 +3105,7 @@ const MOVIES = [
       "惊悚"
     ],
     "douban_rating": 8.8,
-    "douban_votes": "1087214人评价",
+    "douban_votes": "1087922人评价",
     "tmdb_rating": 8.383,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -3138,8 +3138,8 @@ const MOVIES = [
       "惊悚"
     ],
     "douban_rating": 9.0,
-    "douban_votes": "587747人评价",
-    "tmdb_rating": 7.813,
+    "douban_votes": "588304人评价",
+    "tmdb_rating": 7.8,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "梦的勾结。",
@@ -3170,7 +3170,7 @@ const MOVIES = [
       "古装"
     ],
     "douban_rating": 8.8,
-    "douban_votes": "1251085人评价",
+    "douban_votes": "1251769人评价",
     "tmdb_rating": 7.5,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -3200,8 +3200,8 @@ const MOVIES = [
       "剧情"
     ],
     "douban_rating": 9.1,
-    "douban_votes": "483876人评价",
-    "tmdb_rating": 8.1,
+    "douban_votes": "484257人评价",
+    "tmdb_rating": 8.102,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "人言可畏。",
@@ -3230,13 +3230,13 @@ const MOVIES = [
       "剧情"
     ],
     "douban_rating": 8.8,
-    "douban_votes": "1578628人评价",
+    "douban_votes": "1579731人评价",
     "tmdb_rating": 8.489,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 102 名，评分 8.8。",
     "poster": "posters/douban-27010768.jpg",
-    "overview": "奉俊昊这部定义时代风潮的杰作，将全球对阶级不平等的深刻反思凝练为一场流行电影的反叛盛宴，进一步奠定了他作为世界顶级导演的地位。故事聚焦首尔两个家庭——一户蜗居在低洼社区潮湿半地下室里，勉强维持生计；另一户则栖身于俯瞰城市的现代建筑奇迹之中，尽享奢华生活。两家人逐渐卷入一段危险的关系，以令人震惊的猛烈方式揭开资本主义深层矛盾的黑暗真相。影片凭借导演精心构建的精彩场面调度、出色的群像表演以及惊艳的美术设计，成为一部炫技之作。本片横扫从戛纳电影节到奥斯卡金像奖的几乎所有重要奖项，更在奥斯卡历史上首次让一部非英语电影摘得最佳影片桂冠，由此确立“新韩国电影”不可忽视的国际影响力。[CC]",
+    "overview": "一部定义时代精神的轰动之作，将全球对阶级不平等的深刻反思浓缩为一场颠覆流行电影的杰作。奉俊昊这部融合多种类型的黑色喜剧惊悚片，确立了他作为世界顶级导演之一的地位。故事发生在首尔，两个家庭——一个是在低洼社区潮湿半地下室里勉强维生的贫困家庭，另一个是住在俯瞰城市的现代建筑奇迹中的富裕家庭——逐渐卷入一段危险的关系，以令人震惊的猛烈方式揭开了资本主义深藏的矛盾。影片展现了导演精心构建的场景调度，加上出色的全体演员阵容和惊艳的美术设计，本片几乎横扫从戛纳电影节到奥斯卡金像奖的所有重要奖项，成为首部获得最佳影片奖的非英语电影，使韩国新电影成为国际影坛不可忽视的力量。[CC]",
     "douban_url": "https://movie.douban.com/subject/27010768/",
     "tmdb_id": 496243
   },
@@ -3262,7 +3262,7 @@ const MOVIES = [
       "冒险"
     ],
     "douban_rating": 8.9,
-    "douban_votes": "684712人评价",
+    "douban_votes": "685109人评价",
     "tmdb_rating": 8.322,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -3293,8 +3293,8 @@ const MOVIES = [
       "爱情"
     ],
     "douban_rating": 8.9,
-    "douban_votes": "690697人评价",
-    "tmdb_rating": 7.848,
+    "douban_votes": "691287人评价",
+    "tmdb_rating": 7.839,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 104 名，评分 8.9。",
@@ -3327,7 +3327,7 @@ const MOVIES = [
       "惊悚"
     ],
     "douban_rating": 8.9,
-    "douban_votes": "835551人评价",
+    "douban_votes": "836107人评价",
     "tmdb_rating": 7.801,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -3358,8 +3358,8 @@ const MOVIES = [
       "奇幻"
     ],
     "douban_rating": 9.2,
-    "douban_votes": "346838人评价",
-    "tmdb_rating": 7.826,
+    "douban_votes": "347233人评价",
+    "tmdb_rating": 7.745,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 106 名，评分 9.2。",
@@ -3389,7 +3389,7 @@ const MOVIES = [
       "历史"
     ],
     "douban_rating": 9.5,
-    "douban_votes": "220847人评价",
+    "douban_votes": "221196人评价",
     "tmdb_rating": 8.6,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -3423,7 +3423,7 @@ const MOVIES = [
       "冒险"
     ],
     "douban_rating": 8.8,
-    "douban_votes": "1169684人评价",
+    "douban_votes": "1170397人评价",
     "tmdb_rating": 7.724,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -3455,8 +3455,8 @@ const MOVIES = [
       "惊悚"
     ],
     "douban_rating": 8.9,
-    "douban_votes": "655399人评价",
-    "tmdb_rating": 8.0,
+    "douban_votes": "655875人评价",
+    "tmdb_rating": 7.959,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 109 名，评分 8.9。",
@@ -3487,8 +3487,8 @@ const MOVIES = [
       "家庭"
     ],
     "douban_rating": 8.9,
-    "douban_votes": "633238人评价",
-    "tmdb_rating": 7.889,
+    "douban_votes": "633565人评价",
+    "tmdb_rating": 7.9,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "《我是山姆》的《美丽人生》。",
@@ -3519,7 +3519,7 @@ const MOVIES = [
       "冒险"
     ],
     "douban_rating": 8.9,
-    "douban_votes": "831056人评价",
+    "douban_votes": "831743人评价",
     "tmdb_rating": 7.906,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -3550,8 +3550,8 @@ const MOVIES = [
       "爱情"
     ],
     "douban_rating": 8.9,
-    "douban_votes": "673164人评价",
-    "tmdb_rating": 7.81,
+    "douban_votes": "673740人评价",
+    "tmdb_rating": 7.812,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "九年后的重逢是世俗和责任的交叠，没了悸动和青涩，沧桑而温暖。",
@@ -3581,8 +3581,8 @@ const MOVIES = [
       "爱情"
     ],
     "douban_rating": 8.8,
-    "douban_votes": "824407人评价",
-    "tmdb_rating": 7.968,
+    "douban_votes": "825103人评价",
+    "tmdb_rating": 8.0,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 113 名，评分 8.8。",
@@ -3613,8 +3613,8 @@ const MOVIES = [
       "冒险"
     ],
     "douban_rating": 8.8,
-    "douban_votes": "824927人评价",
-    "tmdb_rating": 7.804,
+    "douban_votes": "825674人评价",
+    "tmdb_rating": 7.803,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 114 名，评分 8.8。",
@@ -3647,8 +3647,8 @@ const MOVIES = [
       "惊悚"
     ],
     "douban_rating": 9.1,
-    "douban_votes": "439627人评价",
-    "tmdb_rating": 8.298,
+    "douban_votes": "440094人评价",
+    "tmdb_rating": 8.293,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 115 名，评分 9.1。",
@@ -3678,8 +3678,8 @@ const MOVIES = [
       "歌舞"
     ],
     "douban_rating": 8.8,
-    "douban_votes": "786898人评价",
-    "tmdb_rating": 7.797,
+    "douban_votes": "787213人评价",
+    "tmdb_rating": 7.807,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "以戏谑来戏谑戏谑。",
@@ -3710,8 +3710,8 @@ const MOVIES = [
       "冒险"
     ],
     "douban_rating": 8.9,
-    "douban_votes": "641524人评价",
-    "tmdb_rating": 7.686,
+    "douban_votes": "641879人评价",
+    "tmdb_rating": 7.688,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "曾经的那段美好会沉淀为一辈子的记忆。",
@@ -3741,8 +3741,8 @@ const MOVIES = [
       "爱情"
     ],
     "douban_rating": 8.8,
-    "douban_votes": "941602人评价",
-    "tmdb_rating": 8.0,
+    "douban_votes": "942160人评价",
+    "tmdb_rating": 7.969,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 118 名，评分 8.8。",
@@ -3772,8 +3772,8 @@ const MOVIES = [
       "喜剧"
     ],
     "douban_rating": 8.9,
-    "douban_votes": "688093人评价",
-    "tmdb_rating": 7.521,
+    "douban_votes": "688482人评价",
+    "tmdb_rating": 7.523,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 119 名，评分 8.9。",
@@ -3802,8 +3802,8 @@ const MOVIES = [
       "剧情"
     ],
     "douban_rating": 8.8,
-    "douban_votes": "753442人评价",
-    "tmdb_rating": 7.866,
+    "douban_votes": "753798人评价",
+    "tmdb_rating": 7.9,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "死可能是一道门，逝去并不是终结，而是超越，走向下一程。",
@@ -3835,8 +3835,8 @@ const MOVIES = [
       "家庭"
     ],
     "douban_rating": 8.8,
-    "douban_votes": "799532人评价",
-    "tmdb_rating": 7.8,
+    "douban_votes": "800107人评价",
+    "tmdb_rating": 7.778,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "每个人心中都有一座断背山。",
@@ -3867,8 +3867,8 @@ const MOVIES = [
       "奇幻"
     ],
     "douban_rating": 8.8,
-    "douban_votes": "815749人评价",
-    "tmdb_rating": 7.898,
+    "douban_votes": "816528人评价",
+    "tmdb_rating": 7.897,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "把每天当作最后一天般珍惜度过，积极拥抱生活，就是幸福。",
@@ -3899,8 +3899,8 @@ const MOVIES = [
       "奇幻"
     ],
     "douban_rating": 8.7,
-    "douban_votes": "1136088人评价",
-    "tmdb_rating": 7.7,
+    "douban_votes": "1136510人评价",
+    "tmdb_rating": 7.718,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 123 名，评分 8.7。",
@@ -3933,8 +3933,8 @@ const MOVIES = [
       "战争"
     ],
     "douban_rating": 8.9,
-    "douban_votes": "614731人评价",
-    "tmdb_rating": 7.946,
+    "douban_votes": "614980人评价",
+    "tmdb_rating": 7.947,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 124 名，评分 8.9。",
@@ -3966,7 +3966,7 @@ const MOVIES = [
       "冒险"
     ],
     "douban_rating": 8.9,
-    "douban_votes": "615778人评价",
+    "douban_votes": "616224人评价",
     "tmdb_rating": 7.818,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -3997,7 +3997,7 @@ const MOVIES = [
       "爱情"
     ],
     "douban_rating": 8.7,
-    "douban_votes": "965965人评价",
+    "douban_votes": "966975人评价",
     "tmdb_rating": 8.051,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -4029,7 +4029,7 @@ const MOVIES = [
       "冒险"
     ],
     "douban_rating": 8.8,
-    "douban_votes": "886265人评价",
+    "douban_votes": "886802人评价",
     "tmdb_rating": 7.867,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -4060,8 +4060,8 @@ const MOVIES = [
       "犯罪"
     ],
     "douban_rating": 8.9,
-    "douban_votes": "544346人评价",
-    "tmdb_rating": 7.433,
+    "douban_votes": "544874人评价",
+    "tmdb_rating": 7.4,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "要做就做得狠一点，这样才能活下去。",
@@ -4093,7 +4093,7 @@ const MOVIES = [
       "惊悚"
     ],
     "douban_rating": 8.7,
-    "douban_votes": "1094182人评价",
+    "douban_votes": "1094715人评价",
     "tmdb_rating": 7.89,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -4123,8 +4123,8 @@ const MOVIES = [
       "剧情"
     ],
     "douban_rating": 9.1,
-    "douban_votes": "381807人评价",
-    "tmdb_rating": 8.02,
+    "douban_votes": "382035人评价",
+    "tmdb_rating": 8.01,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "我的平常生活就是他人的幸福。",
@@ -4156,8 +4156,8 @@ const MOVIES = [
       "古装"
     ],
     "douban_rating": 8.8,
-    "douban_votes": "850899人评价",
-    "tmdb_rating": 7.304,
+    "douban_votes": "851316人评价",
+    "tmdb_rating": 7.3,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 131 名，评分 8.8。",
@@ -4187,8 +4187,8 @@ const MOVIES = [
       "爱情"
     ],
     "douban_rating": 8.8,
-    "douban_votes": "828163人评价",
-    "tmdb_rating": 8.085,
+    "douban_votes": "828875人评价",
+    "tmdb_rating": 8.086,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 132 名，评分 8.8。",
@@ -4219,8 +4219,8 @@ const MOVIES = [
       "情色"
     ],
     "douban_rating": 8.7,
-    "douban_votes": "987572人评价",
-    "tmdb_rating": 7.28,
+    "douban_votes": "988440人评价",
+    "tmdb_rating": 7.3,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "假戏真情，爱欲深海",
@@ -4249,8 +4249,8 @@ const MOVIES = [
       "剧情"
     ],
     "douban_rating": 8.9,
-    "douban_votes": "585444人评价",
-    "tmdb_rating": 7.6,
+    "douban_votes": "586005人评价",
+    "tmdb_rating": 7.604,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "惠及一生的美丽。",
@@ -4283,8 +4283,8 @@ const MOVIES = [
       "冒险"
     ],
     "douban_rating": 8.8,
-    "douban_votes": "788164人评价",
-    "tmdb_rating": 7.9,
+    "douban_votes": "788660人评价",
+    "tmdb_rating": 7.86,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 135 名，评分 8.8。",
@@ -4314,8 +4314,8 @@ const MOVIES = [
       "犯罪"
     ],
     "douban_rating": 9.0,
-    "douban_votes": "444513人评价",
-    "tmdb_rating": 7.412,
+    "douban_votes": "444936人评价",
+    "tmdb_rating": 7.413,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 136 名，评分 9.0。",
@@ -4346,7 +4346,7 @@ const MOVIES = [
       "古装"
     ],
     "douban_rating": 8.8,
-    "douban_votes": "816964人评价",
+    "douban_votes": "817474人评价",
     "tmdb_rating": 7.456,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -4377,8 +4377,8 @@ const MOVIES = [
       "犯罪"
     ],
     "douban_rating": 9.1,
-    "douban_votes": "368434人评价",
-    "tmdb_rating": 7.5,
+    "douban_votes": "368648人评价",
+    "tmdb_rating": 7.509,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 138 名，评分 9.1。",
@@ -4409,8 +4409,8 @@ const MOVIES = [
       "爱情"
     ],
     "douban_rating": 8.7,
-    "douban_votes": "1034442人评价",
-    "tmdb_rating": 7.92,
+    "douban_votes": "1034930人评价",
+    "tmdb_rating": 7.9,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 139 名，评分 8.7。",
@@ -4439,8 +4439,8 @@ const MOVIES = [
       "剧情"
     ],
     "douban_rating": 9.0,
-    "douban_votes": "483660人评价",
-    "tmdb_rating": 7.8,
+    "douban_votes": "483912人评价",
+    "tmdb_rating": 7.852,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "那些静得只能听见呼吸的日子里，你明白孤独即生活。",
@@ -4471,8 +4471,8 @@ const MOVIES = [
       "奇幻"
     ],
     "douban_rating": 9.2,
-    "douban_votes": "316478人评价",
-    "tmdb_rating": 7.7,
+    "douban_votes": "316717人评价",
+    "tmdb_rating": 7.735,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 141 名，评分 9.2。",
@@ -4504,7 +4504,7 @@ const MOVIES = [
       "冒险"
     ],
     "douban_rating": 8.8,
-    "douban_votes": "711350人评价",
+    "douban_votes": "711872人评价",
     "tmdb_rating": 8.194,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -4535,8 +4535,8 @@ const MOVIES = [
       "爱情"
     ],
     "douban_rating": 8.8,
-    "douban_votes": "709417人评价",
-    "tmdb_rating": 7.8,
+    "douban_votes": "709790人评价",
+    "tmdb_rating": 7.83,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 143 名，评分 8.8。",
@@ -4567,8 +4567,8 @@ const MOVIES = [
       "动画"
     ],
     "douban_rating": 8.9,
-    "douban_votes": "530910人评价",
-    "tmdb_rating": 7.941,
+    "douban_votes": "531150人评价",
+    "tmdb_rating": 7.939,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 144 名，评分 8.9。",
@@ -4599,8 +4599,8 @@ const MOVIES = [
       "灾难"
     ],
     "douban_rating": 8.6,
-    "douban_votes": "1379622人评价",
-    "tmdb_rating": 7.75,
+    "douban_votes": "1380514人评价",
+    "tmdb_rating": 7.7,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "揭露人性的丧尸题材力作。",
@@ -4631,8 +4631,8 @@ const MOVIES = [
       "爱情"
     ],
     "douban_rating": 8.8,
-    "douban_votes": "655969人评价",
-    "tmdb_rating": 7.354,
+    "douban_votes": "656329人评价",
+    "tmdb_rating": 7.355,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "有时候幸福需要等一等。",
@@ -4663,8 +4663,8 @@ const MOVIES = [
       "同性"
     ],
     "douban_rating": 8.8,
-    "douban_votes": "844677人评价",
-    "tmdb_rating": 8.074,
+    "douban_votes": "845227人评价",
+    "tmdb_rating": 8.073,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "沉醉在电影的情感和视听氛围中无法自拔。",
@@ -4695,7 +4695,7 @@ const MOVIES = [
       "冒险"
     ],
     "douban_rating": 8.7,
-    "douban_votes": "1067199人评价",
+    "douban_votes": "1067806人评价",
     "tmdb_rating": 7.264,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -4704,36 +4704,6 @@ const MOVIES = [
     "overview": "超级坏蛋格鲁 在听说埃及金字塔被盗的新闻后不满市面上新贼辈出，决定在纳法利欧博士 的帮助下建造火箭升空盗取月亮。在向坏蛋银行贷款的过程中，格鲁盗取的收缩射线枪被新贼维克托 抢走。为了夺回收缩射线枪，格鲁决定领养三位孤儿——玛戈、伊迪丝 和阿格蕾丝，利用她们进入维克托的城堡兜售饼干的机会实施偷盗，计划成功后再偷偷处理掉三个小孩。然而在平凡的日常相处中，格鲁却发现自己越来越离不开这三个小鬼，但这样的感情用事却将严重影响周密的盗月计划……",
     "douban_url": "https://movie.douban.com/subject/3287562/",
     "tmdb_id": 20352
-  },
-  {
-    "id": "douban-25814707",
-    "title": "小森林 冬春篇",
-    "title_en": "リトル・フォレスト 冬・春",
-    "year": "2015",
-    "directors": [
-      "森淳一"
-    ],
-    "actors": [
-      "桥本爱",
-      "三浦贵大",
-      "松冈茉优",
-      "温水洋一",
-      "桐岛加恋",
-      "筱川桃音"
-    ],
-    "genres": [
-      "剧情"
-    ],
-    "douban_rating": 9.0,
-    "douban_votes": "428845人评价",
-    "tmdb_rating": 7.868,
-    "rt_tomatometer": null,
-    "rt_audience": null,
-    "reason": "尊敬他人，尊敬你生活的这片土地，明白孤独是人生的常态。",
-    "poster": "posters/douban-25814707.jpg",
-    "overview": "　　该片根据漫画家五十岚大介的同名人气漫画改编，桥本饰演从都市回到乡村的主人公市子，描绘了在严酷大自然中过上自给自足生活的市子，为了每天的食材不得不学习种田的故事。全片在岩手县取景拍摄，当地春冬的美景尽收眼底。",
-    "douban_url": "https://movie.douban.com/subject/25814707/",
-    "tmdb_id": 336026
   },
   {
     "id": "douban-1303037",
@@ -4759,15 +4729,45 @@ const MOVIES = [
       "家庭"
     ],
     "douban_rating": 9.0,
-    "douban_votes": "447095人评价",
-    "tmdb_rating": 7.2,
+    "douban_votes": "447571人评价",
+    "tmdb_rating": 7.233,
     "rt_tomatometer": null,
     "rt_audience": null,
-    "reason": "豆瓣 Top 250 第 150 名，评分 9.0。",
+    "reason": "豆瓣 Top 250 第 149 名，评分 9.0。",
     "poster": "posters/douban-1303037.jpg",
     "overview": "伟同（赵文瑄 饰）是事业有成的男同志，与男友赛门（米切尔·利希藤斯坦 饰）在美国过着幸福的同居日子，烦恼来自要用各种招数应对远在台北的父（郎雄 饰）母（归亚蕾 饰）的一次次逼婚。伟同被逼以“乖乖仔”形象修书一封声称会在美国结婚，没料父母想亲眼见证。无奈，他只得拉上来自上海的不得志的女艺术家葳葳（金素梅 饰）“假婚”，想逃过一劫。\r 父母对葳葳相当满意，却对伟同的草率态度不满，为让父母满意尽快返回台北，伟同犹如“拼命三郎”使出了浑身解数。但人算不如天算，不断的波折使得父母的返台日期一次次推迟，令他和赛门的感情亮起“红灯”，而葳葳又意外怀上了他的孩子。似乎，伟同在强大的父母（传统）面前，只能选择去做一个 “表面正常”的男人。",
     "douban_url": "https://movie.douban.com/subject/1303037/",
     "tmdb_id": 9261
+  },
+  {
+    "id": "douban-25814707",
+    "title": "小森林 冬春篇",
+    "title_en": "リトル・フォレスト 冬・春",
+    "year": "2015",
+    "directors": [
+      "森淳一"
+    ],
+    "actors": [
+      "桥本爱",
+      "三浦贵大",
+      "松冈茉优",
+      "温水洋一",
+      "桐岛加恋",
+      "筱川桃音"
+    ],
+    "genres": [
+      "剧情"
+    ],
+    "douban_rating": 9.0,
+    "douban_votes": "429057人评价",
+    "tmdb_rating": 7.869,
+    "rt_tomatometer": null,
+    "rt_audience": null,
+    "reason": "尊敬他人，尊敬你生活的这片土地，明白孤独是人生的常态。",
+    "poster": "posters/douban-25814707.jpg",
+    "overview": "　　该片根据漫画家五十岚大介的同名人气漫画改编，桥本饰演从都市回到乡村的主人公市子，描绘了在严酷大自然中过上自给自足生活的市子，为了每天的食材不得不学习种田的故事。全片在岩手县取景拍摄，当地春冬的美景尽收眼底。",
+    "douban_url": "https://movie.douban.com/subject/25814707/",
+    "tmdb_id": 336026
   },
   {
     "id": "douban-35426925",
@@ -4791,8 +4791,8 @@ const MOVIES = [
       "音乐"
     ],
     "douban_rating": 9.1,
-    "douban_votes": "472680人评价",
-    "tmdb_rating": 7.95,
+    "douban_votes": "473578人评价",
+    "tmdb_rating": 7.953,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 151 名，评分 9.1。",
@@ -4822,7 +4822,7 @@ const MOVIES = [
       "悬疑"
     ],
     "douban_rating": 8.8,
-    "douban_votes": "758542人评价",
+    "douban_votes": "758946人评价",
     "tmdb_rating": 7.584,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -4855,8 +4855,8 @@ const MOVIES = [
       "奇幻"
     ],
     "douban_rating": 8.8,
-    "douban_votes": "626707人评价",
-    "tmdb_rating": 8.251,
+    "douban_votes": "627177人评价",
+    "tmdb_rating": 8.246,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "触不到的恋人。",
@@ -4887,8 +4887,8 @@ const MOVIES = [
       "剧情"
     ],
     "douban_rating": 9.3,
-    "douban_votes": "243737人评价",
-    "tmdb_rating": 8.5,
+    "douban_votes": "243974人评价",
+    "tmdb_rating": 8.4,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 154 名，评分 9.3。",
@@ -4919,8 +4919,8 @@ const MOVIES = [
       "冒险"
     ],
     "douban_rating": 8.6,
-    "douban_votes": "1545833人评价",
-    "tmdb_rating": 7.583,
+    "douban_votes": "1546604人评价",
+    "tmdb_rating": 7.582,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "写给影迷，动漫迷和游戏迷的一封情书。",
@@ -4951,8 +4951,8 @@ const MOVIES = [
       "动画"
     ],
     "douban_rating": 8.9,
-    "douban_votes": "479640人评价",
-    "tmdb_rating": 7.88,
+    "douban_votes": "479867人评价",
+    "tmdb_rating": 7.882,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "你是我最好的朋友，你是我唯一的朋友 。",
@@ -4984,8 +4984,8 @@ const MOVIES = [
       "同性"
     ],
     "douban_rating": 8.8,
-    "douban_votes": "733419人评价",
-    "tmdb_rating": 7.976,
+    "douban_votes": "733892人评价",
+    "tmdb_rating": 7.975,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "他给机器起名“克里斯托弗”，因为这是他初恋的名字。",
@@ -5016,8 +5016,8 @@ const MOVIES = [
       "音乐"
     ],
     "douban_rating": 8.7,
-    "douban_votes": "1171050人评价",
-    "tmdb_rating": 8.085,
+    "douban_votes": "1171945人评价",
+    "tmdb_rating": 8.083,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 158 名，评分 8.7。",
@@ -5048,7 +5048,7 @@ const MOVIES = [
       "恐怖"
     ],
     "douban_rating": 9.0,
-    "douban_votes": "368457人评价",
+    "douban_votes": "368877人评价",
     "tmdb_rating": 8.405,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -5081,7 +5081,7 @@ const MOVIES = [
       "冒险"
     ],
     "douban_rating": 8.8,
-    "douban_votes": "638414人评价",
+    "douban_votes": "638800人评价",
     "tmdb_rating": 7.745,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -5111,7 +5111,7 @@ const MOVIES = [
       "剧情"
     ],
     "douban_rating": 9.4,
-    "douban_votes": "188831人评价",
+    "douban_votes": "189046人评价",
     "tmdb_rating": 8.3,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -5143,8 +5143,8 @@ const MOVIES = [
       "动画"
     ],
     "douban_rating": 8.5,
-    "douban_votes": "1627244人评价",
-    "tmdb_rating": 8.493,
+    "douban_votes": "1628180人评价",
+    "tmdb_rating": 8.492,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "穿越错位的时空，仰望陨落的星辰，你没留下你的名字，我却无法忘记那句“我爱你”。",
@@ -5152,6 +5152,37 @@ const MOVIES = [
     "overview": "生活在深山小镇的高中女生宫水三叶一直向往着东京的生活，而住在东京的高中男生立花泷也过着属于自己的忙碌日常。某天，两人开始在梦中交换身体，以彼此的身份体验完全不同的人生。最初的困惑与争执过后，他们逐渐学会通过留言了解对方，并在一次次交换中建立起特殊的羁绊。然而就在两人越来越在意彼此时，身体交换却突然停止。为了找到那个从未真正见过、却早已深深影响自己的人，泷开始循着记忆中的线索寻找三叶，而隐藏在这场奇妙相遇背后的秘密也逐渐浮出水面……",
     "douban_url": "https://movie.douban.com/subject/26683290/",
     "tmdb_id": 372058
+  },
+  {
+    "id": "douban-1422283",
+    "title": "高山下的花环",
+    "title_en": "Wreaths at the Foot of the Mountain",
+    "year": "1984",
+    "directors": [
+      "谢晋"
+    ],
+    "actors": [
+      "吕晓禾",
+      "唐国强",
+      "何伟",
+      "童超",
+      "盖克",
+      "王玉梅"
+    ],
+    "genres": [
+      "剧情",
+      "战争"
+    ],
+    "douban_rating": 9.5,
+    "douban_votes": "173835人评价",
+    "tmdb_rating": 8.5,
+    "rt_tomatometer": null,
+    "rt_audience": null,
+    "reason": "豆瓣 Top 250 第 163 名，评分 9.5。",
+    "poster": "posters/douban-1422283.jpg",
+    "overview": "影片跟随一支解放军连队从训练、参加1979年对越自卫反击战到战后余波的全过程，聚焦军队内部因特权现象激发的矛盾与反思。",
+    "douban_url": "https://movie.douban.com/subject/1422283/",
+    "tmdb_id": 258424
   },
   {
     "id": "douban-26325320",
@@ -5176,7 +5207,7 @@ const MOVIES = [
       "战争"
     ],
     "douban_rating": 8.7,
-    "douban_votes": "876307人评价",
+    "douban_votes": "876727人评价",
     "tmdb_rating": 8.192,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -5185,37 +5216,6 @@ const MOVIES = [
     "overview": "第二次世界大战期间，来自弗吉尼亚州的戴斯蒙德·道斯主动参军，希望以医疗兵的身份救助战场上的伤员。然而由于个人信仰，他坚持不携带武器，也拒绝杀害任何人，这一选择让他在军营中遭到战友和上级的质疑、排斥，甚至一度面临无法继续服役的困境。尽管如此，道斯始终没有放弃自己的原则，也不愿放弃奔赴前线救人的愿望。当他最终随部队来到冲绳岛，被派往伤亡惨重的钢锯岭战场时，这个从未拿起过武器的医疗兵，也将在真正的枪林弹雨中面对对信念与勇气最严酷的考验……",
     "douban_url": "https://movie.douban.com/subject/26325320/",
     "tmdb_id": 324786
-  },
-  {
-    "id": "douban-1422283",
-    "title": "高山下的花环",
-    "title_en": "Wreaths at the Foot of the Mountain",
-    "year": "1984",
-    "directors": [
-      "谢晋"
-    ],
-    "actors": [
-      "吕晓禾",
-      "唐国强",
-      "何伟",
-      "童超",
-      "盖克",
-      "王玉梅"
-    ],
-    "genres": [
-      "剧情",
-      "战争"
-    ],
-    "douban_rating": 9.5,
-    "douban_votes": "173443人评价",
-    "tmdb_rating": 8.5,
-    "rt_tomatometer": null,
-    "rt_audience": null,
-    "reason": "豆瓣 Top 250 第 164 名，评分 9.5。",
-    "poster": "posters/douban-1422283.jpg",
-    "overview": "影片跟随一支解放军连队从训练、参加1979年对越自卫反击战到战后余波的全过程，聚焦军队内部因特权现象激发的矛盾与反思。",
-    "douban_url": "https://movie.douban.com/subject/1422283/",
-    "tmdb_id": 258424
   },
   {
     "id": "douban-1291992",
@@ -5239,8 +5239,8 @@ const MOVIES = [
       "犯罪"
     ],
     "douban_rating": 9.0,
-    "douban_votes": "366984人评价",
-    "tmdb_rating": 7.597,
+    "douban_votes": "367462人评价",
+    "tmdb_rating": 7.6,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 165 名，评分 9.0。",
@@ -5272,7 +5272,7 @@ const MOVIES = [
       "古装"
     ],
     "douban_rating": 8.7,
-    "douban_votes": "731268人评价",
+    "douban_votes": "731604人评价",
     "tmdb_rating": 7.124,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -5303,8 +5303,8 @@ const MOVIES = [
       "家庭"
     ],
     "douban_rating": 9.0,
-    "douban_votes": "386051人评价",
-    "tmdb_rating": 7.6,
+    "douban_votes": "386349人评价",
+    "tmdb_rating": 7.562,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 167 名，评分 9.0。",
@@ -5334,8 +5334,8 @@ const MOVIES = [
       "喜剧"
     ],
     "douban_rating": 8.8,
-    "douban_votes": "649393人评价",
-    "tmdb_rating": 7.802,
+    "douban_votes": "649681人评价",
+    "tmdb_rating": 7.783,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "再多各自牛逼的时光，也比不上一起傻逼的岁月。",
@@ -5350,7 +5350,7 @@ const MOVIES = [
     "title_en": "The Matrix Revolutions",
     "year": "2003",
     "directors": [
-      "莉莉·沃卓斯基"
+      "拉娜·沃卓斯基"
     ],
     "actors": [
       "基努·里维斯",
@@ -5365,8 +5365,8 @@ const MOVIES = [
       "科幻"
     ],
     "douban_rating": 8.8,
-    "douban_votes": "508174人评价",
-    "tmdb_rating": 6.762,
+    "douban_votes": "508447人评价",
+    "tmdb_rating": 6.764,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 169 名，评分 8.8。",
@@ -5397,7 +5397,7 @@ const MOVIES = [
       "悬疑"
     ],
     "douban_rating": 8.7,
-    "douban_votes": "742533人评价",
+    "douban_votes": "742888人评价",
     "tmdb_rating": 7.201,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -5429,8 +5429,8 @@ const MOVIES = [
       "惊悚"
     ],
     "douban_rating": 8.9,
-    "douban_votes": "484288人评价",
-    "tmdb_rating": 7.45,
+    "douban_votes": "484624人评价",
+    "tmdb_rating": 7.451,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "像吃了苏打饼一样干脆的电影。",
@@ -5461,8 +5461,8 @@ const MOVIES = [
       "惊悚"
     ],
     "douban_rating": 8.7,
-    "douban_votes": "1143692人评价",
-    "tmdb_rating": 8.113,
+    "douban_votes": "1144250人评价",
+    "tmdb_rating": 8.112,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 172 名，评分 8.7。",
@@ -5493,8 +5493,8 @@ const MOVIES = [
       "惊悚"
     ],
     "douban_rating": 8.8,
-    "douban_votes": "584414人评价",
-    "tmdb_rating": 7.275,
+    "douban_votes": "584844人评价",
+    "tmdb_rating": 7.276,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 173 名，评分 8.8。",
@@ -5524,7 +5524,7 @@ const MOVIES = [
       "犯罪"
     ],
     "douban_rating": 8.7,
-    "douban_votes": "937999人评价",
+    "douban_votes": "938507人评价",
     "tmdb_rating": 8.049,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -5556,8 +5556,8 @@ const MOVIES = [
       "恐怖"
     ],
     "douban_rating": 8.7,
-    "douban_votes": "629915人评价",
-    "tmdb_rating": 7.43,
+    "douban_votes": "630378人评价",
+    "tmdb_rating": 7.4,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "真相就在眼前。",
@@ -5588,7 +5588,7 @@ const MOVIES = [
       "同性"
     ],
     "douban_rating": 8.8,
-    "douban_votes": "517186人评价",
+    "douban_votes": "517487人评价",
     "tmdb_rating": 7.901,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -5620,8 +5620,8 @@ const MOVIES = [
       "冒险"
     ],
     "douban_rating": 8.7,
-    "douban_votes": "938051人评价",
-    "tmdb_rating": 6.949,
+    "douban_votes": "938527人评价",
+    "tmdb_rating": 6.95,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "老少皆宜，这就是好莱坞动画的魅力。",
@@ -5651,7 +5651,7 @@ const MOVIES = [
       "犯罪"
     ],
     "douban_rating": 8.6,
-    "douban_votes": "946377人评价",
+    "douban_votes": "946897人评价",
     "tmdb_rating": 7.6,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -5683,7 +5683,7 @@ const MOVIES = [
       "爱情"
     ],
     "douban_rating": 9.1,
-    "douban_votes": "277580人评价",
+    "douban_votes": "277866人评价",
     "tmdb_rating": 8.1,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -5716,8 +5716,8 @@ const MOVIES = [
       "悬疑"
     ],
     "douban_rating": 8.9,
-    "douban_votes": "398917人评价",
-    "tmdb_rating": 8.5,
+    "douban_votes": "399243人评价",
+    "tmdb_rating": 8.504,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 180 名，评分 8.9。",
@@ -5748,8 +5748,8 @@ const MOVIES = [
       "冒险"
     ],
     "douban_rating": 8.9,
-    "douban_votes": "411101人评价",
-    "tmdb_rating": 8.042,
+    "douban_votes": "411512人评价",
+    "tmdb_rating": 8.0,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 181 名，评分 8.9。",
@@ -5779,8 +5779,8 @@ const MOVIES = [
       "爱情"
     ],
     "douban_rating": 8.8,
-    "douban_votes": "489795人评价",
-    "tmdb_rating": 7.493,
+    "douban_votes": "490350人评价",
+    "tmdb_rating": 7.495,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "所谓爱情，就是话唠一路，都不会心生腻烦，彼此嫌弃。",
@@ -5810,7 +5810,7 @@ const MOVIES = [
       "家庭"
     ],
     "douban_rating": 8.8,
-    "douban_votes": "537559人评价",
+    "douban_votes": "537967人评价",
     "tmdb_rating": 7.6,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -5842,7 +5842,7 @@ const MOVIES = [
       "悬疑"
     ],
     "douban_rating": 8.7,
-    "douban_votes": "634922人评价",
+    "douban_votes": "635419人评价",
     "tmdb_rating": 7.661,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -5873,7 +5873,7 @@ const MOVIES = [
       "剧情"
     ],
     "douban_rating": 9.0,
-    "douban_votes": "340351人评价",
+    "douban_votes": "340539人评价",
     "tmdb_rating": 8.423,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -5906,8 +5906,8 @@ const MOVIES = [
       "惊悚"
     ],
     "douban_rating": 8.7,
-    "douban_votes": "727183人评价",
-    "tmdb_rating": 8.2,
+    "douban_votes": "727855人评价",
+    "tmdb_rating": 8.175,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 186 名，评分 8.7。",
@@ -5938,7 +5938,7 @@ const MOVIES = [
       "冒险"
     ],
     "douban_rating": 8.9,
-    "douban_votes": "400850人评价",
+    "douban_votes": "401022人评价",
     "tmdb_rating": 7.94,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -5970,8 +5970,8 @@ const MOVIES = [
       "犯罪"
     ],
     "douban_rating": 8.6,
-    "douban_votes": "620276人评价",
-    "tmdb_rating": 7.4,
+    "douban_votes": "620812人评价",
+    "tmdb_rating": 7.357,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 188 名，评分 8.6。",
@@ -6003,8 +6003,8 @@ const MOVIES = [
       "犯罪"
     ],
     "douban_rating": 8.8,
-    "douban_votes": "499004人评价",
-    "tmdb_rating": 6.9,
+    "douban_votes": "499277人评价",
+    "tmdb_rating": 6.865,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 189 名，评分 8.8。",
@@ -6036,8 +6036,8 @@ const MOVIES = [
       "惊悚"
     ],
     "douban_rating": 8.5,
-    "douban_votes": "1065719人评价",
-    "tmdb_rating": 6.916,
+    "douban_votes": "1066659人评价",
+    "tmdb_rating": 6.918,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "不要企图在重复中寻找已经失去的爱。",
@@ -6067,8 +6067,8 @@ const MOVIES = [
       "爱情"
     ],
     "douban_rating": 9.3,
-    "douban_votes": "200209人评价",
-    "tmdb_rating": 7.921,
+    "douban_votes": "200426人评价",
+    "tmdb_rating": 7.9,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 191 名，评分 9.3。",
@@ -6100,8 +6100,8 @@ const MOVIES = [
       "冒险"
     ],
     "douban_rating": 8.7,
-    "douban_votes": "625552人评价",
-    "tmdb_rating": 7.359,
+    "douban_votes": "625897人评价",
+    "tmdb_rating": 7.36,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "迪士尼和皮克斯拿错剧本的产物。",
@@ -6132,8 +6132,8 @@ const MOVIES = [
       "冒险"
     ],
     "douban_rating": 8.8,
-    "douban_votes": "537407人评价",
-    "tmdb_rating": 7.839,
+    "douban_votes": "537731人评价",
+    "tmdb_rating": 7.84,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 193 名，评分 8.8。",
@@ -6163,8 +6163,8 @@ const MOVIES = [
       "犯罪"
     ],
     "douban_rating": 8.9,
-    "douban_votes": "384541人评价",
-    "tmdb_rating": 8.199,
+    "douban_votes": "385010人评价",
+    "tmdb_rating": 8.2,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 194 名，评分 8.9。",
@@ -6195,8 +6195,8 @@ const MOVIES = [
       "家庭"
     ],
     "douban_rating": 8.7,
-    "douban_votes": "910333人评价",
-    "tmdb_rating": 7.831,
+    "douban_votes": "910658人评价",
+    "tmdb_rating": 7.8,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "我们组成了家。",
@@ -6227,8 +6227,8 @@ const MOVIES = [
       "动画"
     ],
     "douban_rating": 9.0,
-    "douban_votes": "301488人评价",
-    "tmdb_rating": 7.928,
+    "douban_votes": "301797人评价",
+    "tmdb_rating": 7.926,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 196 名，评分 9.0。",
@@ -6259,7 +6259,7 @@ const MOVIES = [
       "冒险"
     ],
     "douban_rating": 8.7,
-    "douban_votes": "698887人评价",
+    "douban_votes": "699247人评价",
     "tmdb_rating": 7.388,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -6292,8 +6292,8 @@ const MOVIES = [
       "战争"
     ],
     "douban_rating": 8.9,
-    "douban_votes": "376117人评价",
-    "tmdb_rating": 7.721,
+    "douban_votes": "376479人评价",
+    "tmdb_rating": 7.723,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "当这个世界闭上双眼，他却敞开了怀抱。",
@@ -6322,8 +6322,8 @@ const MOVIES = [
       "剧情"
     ],
     "douban_rating": 9.2,
-    "douban_votes": "223952人评价",
-    "tmdb_rating": 7.8,
+    "douban_votes": "224088人评价",
+    "tmdb_rating": 7.821,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 199 名，评分 9.2。",
@@ -6353,7 +6353,7 @@ const MOVIES = [
       "家庭"
     ],
     "douban_rating": 8.7,
-    "douban_votes": "620378人评价",
+    "douban_votes": "620555人评价",
     "tmdb_rating": 7.6,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -6385,8 +6385,8 @@ const MOVIES = [
       "冒险"
     ],
     "douban_rating": 8.6,
-    "douban_votes": "679623人评价",
-    "tmdb_rating": 7.236,
+    "douban_votes": "680594人评价",
+    "tmdb_rating": 7.235,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 201 名，评分 8.6。",
@@ -6417,7 +6417,7 @@ const MOVIES = [
       "歌舞"
     ],
     "douban_rating": 8.4,
-    "douban_votes": "1160159人评价",
+    "douban_votes": "1161731人评价",
     "tmdb_rating": 7.9,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -6448,8 +6448,8 @@ const MOVIES = [
       "爱情"
     ],
     "douban_rating": 8.6,
-    "douban_votes": "862221人评价",
-    "tmdb_rating": 7.8,
+    "douban_votes": "863236人评价",
+    "tmdb_rating": 7.775,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 203 名，评分 8.6。",
@@ -6480,8 +6480,8 @@ const MOVIES = [
       "剧情"
     ],
     "douban_rating": 8.7,
-    "douban_votes": "555529人评价",
-    "tmdb_rating": 7.198,
+    "douban_votes": "555947人评价",
+    "tmdb_rating": 7.2,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "用剩余不多的时间，去燃烧整个生命。",
@@ -6512,7 +6512,7 @@ const MOVIES = [
       "惊悚"
     ],
     "douban_rating": 8.6,
-    "douban_votes": "947366人评价",
+    "douban_votes": "948013人评价",
     "tmdb_rating": 7.312,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -6543,8 +6543,8 @@ const MOVIES = [
       "喜剧"
     ],
     "douban_rating": 8.7,
-    "douban_votes": "571794人评价",
-    "tmdb_rating": 7.9,
+    "douban_votes": "572221人评价",
+    "tmdb_rating": 7.909,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "人们可以登上月球，却永远无法探索人们内心的宇宙。",
@@ -6575,8 +6575,8 @@ const MOVIES = [
       "犯罪"
     ],
     "douban_rating": 8.7,
-    "douban_votes": "530530人评价",
-    "tmdb_rating": 7.866,
+    "douban_votes": "530837人评价",
+    "tmdb_rating": 7.865,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "始于荒诞，止于更荒诞。",
@@ -6607,7 +6607,7 @@ const MOVIES = [
       "冒险"
     ],
     "douban_rating": 8.7,
-    "douban_votes": "632826人评价",
+    "douban_votes": "633209人评价",
     "tmdb_rating": 7.642,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -6637,7 +6637,7 @@ const MOVIES = [
       "犯罪"
     ],
     "douban_rating": 8.9,
-    "douban_votes": "354865人评价",
+    "douban_votes": "355075人评价",
     "tmdb_rating": 7.6,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -6646,6 +6646,36 @@ const MOVIES = [
     "overview": "　　尕玉（张磊 饰）本来是个警察，为了调查藏羚羊猎杀状况，他假扮记者身份，随考察团来到可可西里——那里气候寒冷、空气稀薄，含氧量极低。就在这个人类生存的“禁区”，尕玉目睹了一幕幕人性的贪婪以及人类与环境的狂暴冲突。首先是藏羚羊保护站的巡山队员被盗猎人枪杀，接下来他们见到了悲惨的一幕：盗猎者逃走，只留下众多只剩嶙峋白骨的藏羚羊。巡山队员在恶劣的环境中追捕凶手，最终只夺回了一部份的藏羚羊皮毛。一方面要与恶劣的自然环境抗争、另一方面还要与凶残的盗猎者周旋，巡山队员和尕玉面临着生死考验。",
     "douban_url": "https://movie.douban.com/subject/1308857/",
     "tmdb_id": 16074
+  },
+  {
+    "id": "douban-1293323",
+    "title": "大红灯笼高高挂",
+    "title_en": "Épouses et concubines",
+    "year": "1991",
+    "directors": [
+      "张艺谋"
+    ],
+    "actors": [
+      "巩俐",
+      "何赛飞",
+      "曹翠芬",
+      "孔琳",
+      "金淑媛",
+      "马精武"
+    ],
+    "genres": [
+      "剧情"
+    ],
+    "douban_rating": 8.8,
+    "douban_votes": "394808人评价",
+    "tmdb_rating": 8.049,
+    "rt_tomatometer": null,
+    "rt_audience": null,
+    "reason": "豆瓣 Top 250 第 210 名，评分 8.8。",
+    "poster": "posters/douban-1293323.jpg",
+    "overview": "本片改编自苏童小说《妻妾成群》，影片围绕旧社会时候“一夫多妻制”的封建礼教，讲述了民国年间一个大户人家的几房姨太太争风吃醋，并引发一系列人伦悲剧的故事。在1991年的第48届威尼斯国际电影节上荣获圣马克银狮奖，并在当届奥斯卡金像奖上获得最佳外语片提名，成为第二部获得该提名的中国内地电影。影片主创在创作过程中对原著进行了大胆改编，将故事背景从江南小镇改为了山西乔家大院，同时在影像的维度上也完成了超越文本的再创造，导演并非简单讲述了一个“宫斗”的悲剧，而是构建了一个封闭、自洽却又令人窒息的权力系统，故事的舞台被严格限定在陈府高耸的院墙之内，这个如同巨大囚笼的空间，成为了一个微缩的封建社会模型。片中最令人称道的莫过于浓烈、饱和的色彩运用，摄影师赵非将红、黄、灰三种色调交织成一幅幅极具冲击力的画卷，大红灯笼本是喜庆之物，在这里却成了权力与欲望的冰冷符号。点灯、灭灯、封灯，这一套由老爷意志衍生出的仪式，将女性的命运与门前那盏摇曳的红灯笼紧紧捆绑，当红灯笼在灰暗的院落中次第亮起，映照出的不是欢愉，而是女人们为争宠而进行的残酷倾轧。巩俐、何赛飞、曹翠芬等一众演员的表演，更是为这部将中式美学与思想深度完美融合的作品注入了鲜活的灵魂。",
+    "douban_url": "https://movie.douban.com/subject/1293323/",
+    "tmdb_id": 10404
   },
   {
     "id": "douban-5300054",
@@ -6670,45 +6700,15 @@ const MOVIES = [
       "音乐"
     ],
     "douban_rating": 8.6,
-    "douban_votes": "706312人评价",
-    "tmdb_rating": 7.945,
+    "douban_votes": "706715人评价",
+    "tmdb_rating": 7.944,
     "rt_tomatometer": null,
     "rt_audience": null,
-    "reason": "豆瓣 Top 250 第 210 名，评分 8.6。",
+    "reason": "豆瓣 Top 250 第 211 名，评分 8.6。",
     "poster": "posters/douban-5300054.jpg",
     "overview": "本片是对皇后乐队、传奇主唱弗雷迪·莫库里以及他们音乐的致敬盛宴，这是一段充满爱、痛苦、接纳和音乐的旅程。弗雷迪·莫库里曾是希思罗机场的一名普通搬运工，对音乐满腔热血的他，与布莱恩·梅、罗杰·泰勒、约 翰·迪肯组成皇后乐队。这个殿堂级乐队的从无到有，从疏离到重聚，从低谷到巅峰，仿佛就是弗雷迪一生的缩影。",
     "douban_url": "https://movie.douban.com/subject/5300054/",
     "tmdb_id": 424694
-  },
-  {
-    "id": "douban-1293323",
-    "title": "大红灯笼高高挂",
-    "title_en": "Épouses et concubines",
-    "year": "1991",
-    "directors": [
-      "张艺谋"
-    ],
-    "actors": [
-      "巩俐",
-      "何赛飞",
-      "曹翠芬",
-      "孔琳",
-      "金淑媛",
-      "马精武"
-    ],
-    "genres": [
-      "剧情"
-    ],
-    "douban_rating": 8.8,
-    "douban_votes": "393924人评价",
-    "tmdb_rating": 8.044,
-    "rt_tomatometer": null,
-    "rt_audience": null,
-    "reason": "豆瓣 Top 250 第 211 名，评分 8.8。",
-    "poster": "posters/douban-1293323.jpg",
-    "overview": "本片改编自苏童小说《妻妾成群》，影片围绕旧社会时候“一夫多妻制”的封建礼教，讲述了民国年间一个大户人家的几房姨太太争风吃醋，并引发一系列人伦悲剧的故事。在1991年的第48届威尼斯国际电影节上荣获圣马克银狮奖，并在当届奥斯卡金像奖上获得最佳外语片提名，成为第二部获得该提名的中国内地电影。影片主创在创作过程中对原著进行了大胆改编，将故事背景从江南小镇改为了山西乔家大院，同时在影像的维度上也完成了超越文本的再创造，导演并非简单讲述了一个“宫斗”的悲剧，而是构建了一个封闭、自洽却又令人窒息的权力系统，故事的舞台被严格限定在陈府高耸的院墙之内，这个如同巨大囚笼的空间，成为了一个微缩的封建社会模型。片中最令人称道的莫过于浓烈、饱和的色彩运用，摄影师赵非将红、黄、灰三种色调交织成一幅幅极具冲击力的画卷，大红灯笼本是喜庆之物，在这里却成了权力与欲望的冰冷符号。点灯、灭灯、封灯，这一套由老爷意志衍生出的仪式，将女性的命运与门前那盏摇曳的红灯笼紧紧捆绑，当红灯笼在灰暗的院落中次第亮起，映照出的不是欢愉，而是女人们为争宠而进行的残酷倾轧。巩俐、何赛飞、曹翠芬等一众演员的表演，更是为这部将中式美学与思想深度完美融合的作品注入了鲜活的灵魂。",
-    "douban_url": "https://movie.douban.com/subject/1293323/",
-    "tmdb_id": 10404
   },
   {
     "id": "douban-4848115",
@@ -6732,7 +6732,7 @@ const MOVIES = [
       "儿童"
     ],
     "douban_rating": 8.9,
-    "douban_votes": "384461人评价",
+    "douban_votes": "384708人评价",
     "tmdb_rating": 8.134,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -6763,8 +6763,8 @@ const MOVIES = [
       "爱情"
     ],
     "douban_rating": 8.6,
-    "douban_votes": "817653人评价",
-    "tmdb_rating": 7.7,
+    "douban_votes": "817945人评价",
+    "tmdb_rating": 7.727,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "上帝之城+猜火车+阿甘正传+开心辞典=山寨富翁",
@@ -6794,7 +6794,7 @@ const MOVIES = [
       "犯罪"
     ],
     "douban_rating": 8.7,
-    "douban_votes": "580922人评价",
+    "douban_votes": "581400人评价",
     "tmdb_rating": 8.217,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -6803,6 +6803,37 @@ const MOVIES = [
     "overview": "故事分五章进行。二战中德占法国，德军上校汉斯（克里斯托弗·瓦尔兹 Christoph Waltz 饰）号称“犹太猎人”，在一次屠犹行动中，少女苏珊娜（梅勒尼·劳伦特 Mélanie Laurent 饰）侥幸逃脱。与此同时，八名美国犹太士兵在中尉奥尔多（布拉德·皮特 饰） 的带领下潜入德占法国刺杀德国军人，其行动神出鬼没，手法残忍，对德军造成相当威胁，被称为“杂种”。三年后苏珊娜来到巴黎继承了姑母的电影院，结识了德国战斗英雄，电影《国家荣耀》的主演弗里德里克（丹尼尔·布鲁赫 Daniel Brühl 饰）。对苏珊娜一见钟情的弗里德里克说服德国宣传部长约瑟夫·戈培尔（西尔维斯特·格洛斯 Sylvester Groth 饰）在苏珊娜的影院首映《国家荣耀》，希特勒（马丁·乌特克 Martin Wuttke 饰）本人也将出席。苏珊娜决定借放映之机烧毁影院；而在德国间谍女演员布里奇特（戴安娜·克鲁格 Diane Kruger 饰）的安排下，英美联合的刺杀行动“奇诺”也将在首映当晚行动……",
     "douban_url": "https://movie.douban.com/subject/1438652/",
     "tmdb_id": 16869
+  },
+  {
+    "id": "douban-1291844",
+    "title": "终结者2：审判日",
+    "title_en": "Terminator 2: Judgment Day",
+    "year": "1991",
+    "directors": [
+      "詹姆斯·卡梅隆"
+    ],
+    "actors": [
+      "阿诺德·施瓦辛格",
+      "琳达·汉密尔顿",
+      "爱德华·弗朗",
+      "罗伯特·帕特里克",
+      "阿尔·伯恩",
+      "乔·莫顿"
+    ],
+    "genres": [
+      "动作",
+      "科幻"
+    ],
+    "douban_rating": 8.8,
+    "douban_votes": "398230人评价",
+    "tmdb_rating": 8.178,
+    "rt_tomatometer": null,
+    "rt_audience": null,
+    "reason": "豆瓣 Top 250 第 215 名，评分 8.8。",
+    "poster": "posters/douban-1291844.jpg",
+    "overview": "上一部中，超级电脑“天网”阻止人类抵抗领袖约翰·康纳诞生的行动失败，时隔13年后，在“审判日”到来之前，“天网”派出了更加先进的生化机器人T-1000（罗伯特·帕特里克 饰）从公元2029年回到洛杉矶追杀已经长大的约翰，与此同时，约翰也派出了机器人T-800（阿诺· 施瓦辛格 饰）回去保护年幼的自己。\r 此时，萨拉·康纳（琳达·汉密尔顿 饰）因为怪异的言行而住进了精神疗养院，约翰则和养父母住在一起，行为叛逆。T-800找到他们，在逃避T-1000追杀过程中，获得了二人的信任。\r 为了改变未来的历史，挽救人类的命运，萨拉、约翰和T-800 Model 101找到了“天网”之父，迈尔斯·戴森（乔·莫顿 饰），说服他销毁一切有关“天网”的资料，此时，警察和T-1000同时赶来，他们陷入了多方争斗中。",
+    "douban_url": "https://movie.douban.com/subject/1291844/",
+    "tmdb_id": 280
   },
   {
     "id": "douban-1293908",
@@ -6826,11 +6857,11 @@ const MOVIES = [
       "爱情"
     ],
     "douban_rating": 9.3,
-    "douban_votes": "178576人评价",
-    "tmdb_rating": 8.251,
+    "douban_votes": "178730人评价",
+    "tmdb_rating": 8.248,
     "rt_tomatometer": null,
     "rt_audience": null,
-    "reason": "豆瓣 Top 250 第 215 名，评分 9.3。",
+    "reason": "豆瓣 Top 250 第 216 名，评分 9.3。",
     "poster": "posters/douban-1293908.jpg",
     "overview": "这部查理·卓别林最受珍爱的作品，亦是其流浪汉形象的终极篇章。在这部无声影片中，身兼编剧、导演与主演的卓别林达到了悲喜交融的新境界：可爱的流浪汉爱上街头卖花的失明少女（弗吉尼亚·切瑞尔诠释出魔幻般的纯真），却被女孩误认为百万富翁。尽管这部大萧条时期的轰动之作诞生于有声时代来临之后，卓别林仍毅然坚守对默片艺术表现力的热爱。最终成就了他个人艺术的巅峰，亦加冕为默片喜剧的不朽丰碑。",
     "douban_url": "https://movie.douban.com/subject/1293908/",
@@ -6857,7 +6888,7 @@ const MOVIES = [
       "冒险"
     ],
     "douban_rating": 8.6,
-    "douban_votes": "717083人评价",
+    "douban_votes": "717691人评价",
     "tmdb_rating": 7.733,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -6866,37 +6897,6 @@ const MOVIES = [
     "overview": "邓布利多去世后，伏地魔与食死徒的势力迅速扩张，魔法部和霍格沃茨相继落入他们的控制之下。哈利、罗恩和赫敏不再返回学校，而是按照邓布利多留下的任务踏上逃亡之路，寻找并摧毁维系伏地魔不死力量的魂器。失去老师和凤凰社的直接保护后，三人只能依靠彼此，在食死徒不断追捕的阴影下辗转藏身，而魂器本身的黑暗力量也不断考验着他们的友情。随着调查深入，一则关于三件神秘魔法物品的古老传说——“死亡圣器”逐渐浮现。与此同时，伏地魔也在寻找一根足以让自己真正击败哈利的强大魔杖……",
     "douban_url": "https://movie.douban.com/subject/2051007/",
     "tmdb_id": 12444
-  },
-  {
-    "id": "douban-1291844",
-    "title": "终结者2：审判日",
-    "title_en": "Terminator 2: Judgment Day",
-    "year": "1991",
-    "directors": [
-      "詹姆斯·卡梅隆"
-    ],
-    "actors": [
-      "阿诺德·施瓦辛格",
-      "琳达·汉密尔顿",
-      "爱德华·弗朗",
-      "罗伯特·帕特里克",
-      "阿尔·伯恩",
-      "乔·莫顿"
-    ],
-    "genres": [
-      "动作",
-      "科幻"
-    ],
-    "douban_rating": 8.8,
-    "douban_votes": "397818人评价",
-    "tmdb_rating": 8.178,
-    "rt_tomatometer": null,
-    "rt_audience": null,
-    "reason": "豆瓣 Top 250 第 217 名，评分 8.8。",
-    "poster": "posters/douban-1291844.jpg",
-    "overview": "上一部中，超级电脑“天网”阻止人类抵抗领袖约翰·康纳诞生的行动失败，时隔13年后，在“审判日”到来之前，“天网”派出了更加先进的生化机器人T-1000（罗伯特·帕特里克 饰）从公元2029年回到洛杉矶追杀已经长大的约翰，与此同时，约翰也派出了机器人T-800（阿诺· 施瓦辛格 饰）回去保护年幼的自己。\r 此时，萨拉·康纳（琳达·汉密尔顿 饰）因为怪异的言行而住进了精神疗养院，约翰则和养父母住在一起，行为叛逆。T-800找到他们，在逃避T-1000追杀过程中，获得了二人的信任。\r 为了改变未来的历史，挽救人类的命运，萨拉、约翰和T-800 Model 101找到了“天网”之父，迈尔斯·戴森（乔·莫顿 饰），说服他销毁一切有关“天网”的资料，此时，警察和T-1000同时赶来，他们陷入了多方争斗中。",
-    "douban_url": "https://movie.douban.com/subject/1291844/",
-    "tmdb_id": 280
   },
   {
     "id": "douban-25773932",
@@ -6919,7 +6919,7 @@ const MOVIES = [
       "音乐"
     ],
     "douban_rating": 8.6,
-    "douban_votes": "709077人评价",
+    "douban_votes": "709608人评价",
     "tmdb_rating": 8.376,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -6952,8 +6952,8 @@ const MOVIES = [
       "古装"
     ],
     "douban_rating": 8.6,
-    "douban_votes": "613304人评价",
-    "tmdb_rating": 7.271,
+    "douban_votes": "613625人评价",
+    "tmdb_rating": 7.3,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 219 名，评分 8.6。",
@@ -6986,8 +6986,8 @@ const MOVIES = [
       "古装"
     ],
     "douban_rating": 8.6,
-    "douban_votes": "646681人评价",
-    "tmdb_rating": 7.047,
+    "douban_votes": "647001人评价",
+    "tmdb_rating": 7.0,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 220 名，评分 8.6。",
@@ -7017,8 +7017,8 @@ const MOVIES = [
       "惊悚"
     ],
     "douban_rating": 8.6,
-    "douban_votes": "861124人评价",
-    "tmdb_rating": 7.685,
+    "douban_votes": "861534人评价",
+    "tmdb_rating": 7.7,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "黑暗之美。",
@@ -7050,7 +7050,7 @@ const MOVIES = [
       "古装"
     ],
     "douban_rating": 8.7,
-    "douban_votes": "523636人评价",
+    "douban_votes": "523976人评价",
     "tmdb_rating": 7.4,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -7082,7 +7082,7 @@ const MOVIES = [
       "惊悚"
     ],
     "douban_rating": 8.8,
-    "douban_votes": "365107人评价",
+    "douban_votes": "365424人评价",
     "tmdb_rating": 7.568,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -7114,7 +7114,7 @@ const MOVIES = [
       "爱情"
     ],
     "douban_rating": 8.5,
-    "douban_votes": "1066461人评价",
+    "douban_votes": "1066926人评价",
     "tmdb_rating": 7.829,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -7145,8 +7145,8 @@ const MOVIES = [
       "科幻"
     ],
     "douban_rating": 8.7,
-    "douban_votes": "516253人评价",
-    "tmdb_rating": 7.075,
+    "douban_votes": "516570人评价",
+    "tmdb_rating": 7.078,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 225 名，评分 8.7。",
@@ -7177,8 +7177,8 @@ const MOVIES = [
       "冒险"
     ],
     "douban_rating": 8.6,
-    "douban_votes": "590186人评价",
-    "tmdb_rating": 7.758,
+    "douban_votes": "590554人评价",
+    "tmdb_rating": 7.759,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 226 名，评分 8.6。",
@@ -7209,8 +7209,8 @@ const MOVIES = [
       "惊悚"
     ],
     "douban_rating": 8.6,
-    "douban_votes": "709981人评价",
-    "tmdb_rating": 7.207,
+    "douban_votes": "710617人评价",
+    "tmdb_rating": 7.2,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "小成本大魅力。",
@@ -7240,7 +7240,7 @@ const MOVIES = [
       "冒险"
     ],
     "douban_rating": 8.6,
-    "douban_votes": "717826人评价",
+    "douban_votes": "718460人评价",
     "tmdb_rating": 7.673,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -7271,8 +7271,8 @@ const MOVIES = [
       "战争"
     ],
     "douban_rating": 8.9,
-    "douban_votes": "304872人评价",
-    "tmdb_rating": 7.9,
+    "douban_votes": "305071人评价",
+    "tmdb_rating": 7.918,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 229 名，评分 8.9。",
@@ -7301,8 +7301,8 @@ const MOVIES = [
       "剧情"
     ],
     "douban_rating": 8.7,
-    "douban_votes": "450843人评价",
-    "tmdb_rating": 7.748,
+    "douban_votes": "451058人评价",
+    "tmdb_rating": 7.749,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 230 名，评分 8.7。",
@@ -7332,7 +7332,7 @@ const MOVIES = [
       "家庭"
     ],
     "douban_rating": 8.6,
-    "douban_votes": "675802人评价",
+    "douban_votes": "676572人评价",
     "tmdb_rating": 7.549,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -7364,8 +7364,8 @@ const MOVIES = [
       "冒险"
     ],
     "douban_rating": 8.5,
-    "douban_votes": "864795人评价",
-    "tmdb_rating": 7.712,
+    "douban_votes": "865450人评价",
+    "tmdb_rating": 7.713,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 232 名，评分 8.5。",
@@ -7396,8 +7396,8 @@ const MOVIES = [
       "悬疑"
     ],
     "douban_rating": 8.8,
-    "douban_votes": "367513人评价",
-    "tmdb_rating": 8.017,
+    "douban_votes": "367782人评价",
+    "tmdb_rating": 8.0,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 233 名，评分 8.8。",
@@ -7429,7 +7429,7 @@ const MOVIES = [
       "歌舞"
     ],
     "douban_rating": 8.5,
-    "douban_votes": "861730人评价",
+    "douban_votes": "862638人评价",
     "tmdb_rating": 7.249,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -7460,8 +7460,8 @@ const MOVIES = [
       "爱情"
     ],
     "douban_rating": 8.5,
-    "douban_votes": "766034人评价",
-    "tmdb_rating": 7.9,
+    "douban_votes": "766689人评价",
+    "tmdb_rating": 7.888,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "爱情没有那么多借口，如果不能圆满，只能说明爱的不够。",
@@ -7476,7 +7476,7 @@ const MOVIES = [
     "title_en": "The Matrix Reloaded",
     "year": "2003",
     "directors": [
-      "拉娜·沃卓斯基"
+      "莉莉·沃卓斯基"
     ],
     "actors": [
       "基努·里维斯",
@@ -7491,8 +7491,8 @@ const MOVIES = [
       "科幻"
     ],
     "douban_rating": 8.7,
-    "douban_votes": "467346人评价",
-    "tmdb_rating": 7.087,
+    "douban_votes": "467631人评价",
+    "tmdb_rating": 7.088,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 236 名，评分 8.7。",
@@ -7523,8 +7523,8 @@ const MOVIES = [
       "爱情"
     ],
     "douban_rating": 8.5,
-    "douban_votes": "819804人评价",
-    "tmdb_rating": 7.098,
+    "douban_votes": "820263人评价",
+    "tmdb_rating": 7.1,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 237 名，评分 8.5。",
@@ -7556,8 +7556,8 @@ const MOVIES = [
       "冒险"
     ],
     "douban_rating": 8.6,
-    "douban_votes": "777615人评价",
-    "tmdb_rating": 8.404,
+    "douban_votes": "778007人评价",
+    "tmdb_rating": 8.4,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 238 名，评分 8.6。",
@@ -7588,8 +7588,8 @@ const MOVIES = [
       "惊悚"
     ],
     "douban_rating": 8.7,
-    "douban_votes": "412888人评价",
-    "tmdb_rating": 7.339,
+    "douban_votes": "413220人评价",
+    "tmdb_rating": 7.34,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "谁说王家卫镜头很晃？",
@@ -7619,8 +7619,8 @@ const MOVIES = [
       "家庭"
     ],
     "douban_rating": 8.8,
-    "douban_votes": "338792人评价",
-    "tmdb_rating": 7.794,
+    "douban_votes": "339021人评价",
+    "tmdb_rating": 7.795,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "日本的家庭电影已经是世界巅峰了，步履不停是巅峰中的佳作。",
@@ -7651,7 +7651,7 @@ const MOVIES = [
       "爱情"
     ],
     "douban_rating": 8.8,
-    "douban_votes": "327260人评价",
+    "douban_votes": "327521人评价",
     "tmdb_rating": 7.856,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -7683,7 +7683,7 @@ const MOVIES = [
       "家庭"
     ],
     "douban_rating": 8.6,
-    "douban_votes": "610662人评价",
+    "douban_votes": "610915人评价",
     "tmdb_rating": 8.095,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -7714,8 +7714,8 @@ const MOVIES = [
       "犯罪"
     ],
     "douban_rating": 8.7,
-    "douban_votes": "425095人评价",
-    "tmdb_rating": 7.35,
+    "douban_votes": "425411人评价",
+    "tmdb_rating": 7.352,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "做一颗让别人需要你的棋子。",
@@ -7745,8 +7745,8 @@ const MOVIES = [
       "悬疑"
     ],
     "douban_rating": 8.6,
-    "douban_votes": "600335人评价",
-    "tmdb_rating": 7.069,
+    "douban_votes": "601346人评价",
+    "tmdb_rating": 7.079,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 244 名，评分 8.6。",
@@ -7777,8 +7777,8 @@ const MOVIES = [
       "动画"
     ],
     "douban_rating": 9.0,
-    "douban_votes": "228221人评价",
-    "tmdb_rating": 7.932,
+    "douban_votes": "228490人评价",
+    "tmdb_rating": 7.9,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 245 名，评分 9.0。",
@@ -7810,8 +7810,8 @@ const MOVIES = [
       "同性"
     ],
     "douban_rating": 8.6,
-    "douban_votes": "600075人评价",
-    "tmdb_rating": 8.177,
+    "douban_votes": "600865人评价",
+    "tmdb_rating": 8.176,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 246 名，评分 8.6。",
@@ -7842,8 +7842,8 @@ const MOVIES = [
       "冒险"
     ],
     "douban_rating": 8.7,
-    "douban_votes": "430671人评价",
-    "tmdb_rating": 7.562,
+    "douban_votes": "430894人评价",
+    "tmdb_rating": 7.563,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "每个美丽事物背后都是滴血的现实。",
@@ -7874,7 +7874,7 @@ const MOVIES = [
       "历史"
     ],
     "douban_rating": 8.9,
-    "douban_votes": "283571人评价",
+    "douban_votes": "284000人评价",
     "tmdb_rating": 8.053,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -7906,7 +7906,7 @@ const MOVIES = [
       "战争"
     ],
     "douban_rating": 8.8,
-    "douban_votes": "317313人评价",
+    "douban_votes": "317644人评价",
     "tmdb_rating": 7.5,
     "rt_tomatometer": null,
     "rt_audience": null,
@@ -7938,8 +7938,8 @@ const MOVIES = [
       "惊悚"
     ],
     "douban_rating": 8.6,
-    "douban_votes": "504285人评价",
-    "tmdb_rating": 7.49,
+    "douban_votes": "504759人评价",
+    "tmdb_rating": 7.491,
     "rt_tomatometer": null,
     "rt_audience": null,
     "reason": "豆瓣 Top 250 第 250 名，评分 8.6。",
@@ -7980,7 +7980,7 @@ const CHART = [
     "duration": "166分钟",
     "short_comment": "有钱却要做发表去争取独立电影的资金，爱讲故事的人在袒露自己时第一时间关掉了摄像机，聚焦于劳动者但可以完全忽视穿梭在工作场景里的外籍面孔，感知到对方的痛苦但视线依旧飘向监视器里的画面，所谓自由的海岸也难逃镜头的监视，哨子吹得再响也不会有人再回头，我们看到的究竟是同一个月亮吗？",
     "tmdb_id": 1483525,
-    "tmdb_rating": 7.3,
+    "tmdb_rating": 7.229,
     "poster": "posters/douban-36847425.jpg"
   },
   {
@@ -8015,11 +8015,42 @@ const CHART = [
     "duration": "160分钟",
     "short_comment": "表现被男人性取向伤害的女性角色怎么就是黑点了？不表现就不存在了吗？这是一种什么维度上的创作审查制度？",
     "tmdb_id": 1422041,
-    "tmdb_rating": 8.0,
+    "tmdb_rating": 7.9,
     "poster": "posters/douban-37215318.jpg"
   },
   {
     "rank": "3",
+    "title": "珠穆朗玛：云中彼岸",
+    "douban_url": "https://movie.douban.com/subject/37822528/",
+    "subject_id": "37822528",
+    "douban_rating": 8.5,
+    "directors": [
+      "金国威",
+      "伊丽莎白·柴·瓦沙瑞莉"
+    ],
+    "actors": [
+      "吉姆·莫里森",
+      "希拉莉·尼尔森",
+      "金国威",
+      "伊丽莎白·柴·瓦沙瑞莉",
+      "米奇·谢弗",
+      "尤克塔",
+      "托马斯·霍恩拜因"
+    ],
+    "genres": [
+      "纪录片",
+      "运动"
+    ],
+    "year": "2026",
+    "region": "美国",
+    "duration": "115分钟",
+    "short_comment": "不要忘记向导Yukta母亲的眼泪，不希望儿子一直往山上跑可是他就是要去，只是为了生计。在本片记录的珠峰攀登中他遭遇雪崩摔断了腿，被28小时惊险救回，但是2026年他再次遭遇雪崩，团队十人全部遇难。",
+    "tmdb_id": 1603262,
+    "tmdb_rating": 6.5,
+    "poster": "posters/douban-37822528.jpg"
+  },
+  {
+    "rank": "4",
     "title": "懦夫",
     "douban_url": "https://movie.douban.com/subject/37148241/",
     "subject_id": "37148241",
@@ -8033,27 +8064,28 @@ const CHART = [
       "威廉·德·史瑞佛",
       "鲍里斯·布沙",
       "马蒂厄·卡彭蒂埃",
-      "安娜埃尔·富尼耶",
-      "米斯特拉尔·吉多蒂",
-      "杰夫·雅各布",
-      "埃米尔·克拉斯特夫",
-      "蒂杰曼·范·达梅"
+      "马科斯·科洛尼",
+      "杰罗姆·德·法卢瓦兹",
+      "阿伦·迪诺夫",
+      "弗雷德里科·厄拉利",
+      "安娜埃尔·富尼耶"
     ],
     "genres": [
       "剧情",
-      "战争",
-      "同性"
+      "历史",
+      "爱情",
+      "战争"
     ],
     "year": "2026",
     "region": "比利时",
     "duration": "120分钟",
     "short_comment": "德霍特总是很喜欢拍一些自带感情的内容，自带流动，自带光环，所以就会显得有些自我感动。这招看他用过一次及以上，大概也是作者性的一种。本来我觉得也还好，不用这么硬煽，有点没升华上去。但余光里的老白男一遇到男男kiss亲密就开始看手机，我心想干你爹的德霍特你给老子继续这么拍，让这些老白男在针毡上坐死吧！",
     "tmdb_id": 1437981,
-    "tmdb_rating": 7.5,
+    "tmdb_rating": 7.4,
     "poster": "posters/douban-37148241.jpg"
   },
   {
-    "rank": "4",
+    "rank": "5",
     "title": "突如其来",
     "douban_url": "https://movie.douban.com/subject/37342630/",
     "subject_id": "37342630",
@@ -8085,7 +8117,7 @@ const CHART = [
     "poster": "posters/douban-37342630.jpg"
   },
   {
-    "rank": "5",
+    "rank": "6",
     "title": "茫然女王",
     "douban_url": "https://movie.douban.com/subject/35765242/",
     "subject_id": "35765242",
@@ -8113,15 +8145,15 @@ const CHART = [
     "duration": "121分钟",
     "short_comment": "HKIFF 50 Day 9 No. 2 @ KG｜7.2-7.5，冲这个超爽结局和对亲密关系的cynical态度给到四星。拍得很一板一眼，但其实是部细想非常歹毒的我流爽片，和我现在的想法不谋而合：有家庭爱情亲情又怎样？能保你晚年幸福吗？能把深爱伴侣的你和养老院失智陌生老头区分开吗？能让你爱的家人受惠于你作出的个人牺牲吗？本片就告诉你：不能。身边有再多爱你的人结局还是会搞成这样。而且设置年轻人那条线作对照也大可以理解成“做爱繁衍一时爽老了还得火葬场”。衰老和死亡面前人人平等👌所以们花大力气避免这些搞得自己很焦虑有啥意义啊。不如全部甩掉一人面对衰老和死亡，对大家都好（笑）不搞亲密关系不建立家庭可以少害多少人，这可是行善积德啊😊（比较推荐给喜欢哈内克《爱》或者有拉丝冯提尔式幽默感（？）的人",
     "tmdb_id": 1021848,
-    "tmdb_rating": 7.2,
+    "tmdb_rating": 7.375,
     "poster": "posters/douban-35765242.jpg"
   },
   {
-    "rank": "6",
+    "rank": "7",
     "title": "吉姆皇后",
     "douban_url": "https://movie.douban.com/subject/36151274/",
     "subject_id": "36151274",
-    "douban_rating": 7.7,
+    "douban_rating": 7.6,
     "directors": [
       "尼古拉斯·阿塔内",
       "马科·阮"
@@ -8150,77 +8182,35 @@ const CHART = [
     "duration": "85分钟",
     "short_comment": "姜思达这世界如你所愿地发射直男病毒刮起阳刚风暴了。所有人看完电影后都去听美神240期憋客儿。\n没错我们男同性恋就是连Kindness都不知道是什么又能怎？💅\n男主出柜全场鼓掌真的太让人感动了！！！",
     "tmdb_id": 1061798,
-    "tmdb_rating": 7.9,
+    "tmdb_rating": 7.8,
     "poster": "posters/douban-36151274.jpg"
   },
   {
-    "rank": "7",
-    "title": "野兽之心",
-    "douban_url": "https://movie.douban.com/subject/36828393/",
-    "subject_id": "36828393",
-    "douban_rating": 7.3,
+    "rank": "8",
+    "title": "混凝土简史",
+    "douban_url": "https://movie.douban.com/subject/37923994/",
+    "subject_id": "37923994",
+    "douban_rating": 7.4,
     "directors": [
-      "大卫·阿耶"
+      "约翰·威尔逊"
     ],
     "actors": [
-      "布拉德·皮特",
-      "J·K·西蒙斯",
-      "安娜·兰贝",
-      "贾斯廷·梅尔尼克",
-      "肖恩·德泽恩",
-      "乌伯",
-      "希卡",
-      "莱克",
-      "洪多"
+      "迈克尔·因佩里奥利",
+      "约翰·威尔逊",
+      "蒂姆·罗宾逊",
+      "Amy Groening"
     ],
     "genres": [
-      "剧情",
-      "动作",
-      "惊悚",
-      "冒险"
+      "喜剧",
+      "纪录片"
     ],
     "year": "2026",
     "region": "美国",
     "duration": "101分钟",
-    "short_comment": "感谢所有差评，让我把期待降到了足够低，并欣赏到了一部很棒的电影",
-    "tmdb_id": 1263337,
-    "tmdb_rating": 7.616,
-    "poster": "posters/douban-36828393.jpg"
-  },
-  {
-    "rank": "8",
-    "title": "害群之马",
-    "douban_url": "https://movie.douban.com/subject/36623663/",
-    "subject_id": "36623663",
-    "douban_rating": 7.5,
-    "directors": [
-      "乔纳坦·埃茨勒"
-    ],
-    "actors": [
-      "西尔莎·罗南",
-      "埃迪·沃勒",
-      "尼亚·布朗",
-      "雅各布·安德森",
-      "芮姬·阿约拉",
-      "罗伯特·埃姆斯",
-      "肖恩·吉尔德",
-      "杰克·阿什顿",
-      "凯莉·霍华德",
-      "杰伊·雅各布斯"
-    ],
-    "genres": [
-      "喜剧",
-      "犯罪",
-      "悬疑",
-      "惊悚"
-    ],
-    "year": "2025",
-    "region": "英国",
-    "duration": "100分钟",
-    "short_comment": "儿子变坏他不在乎，儿子把同学推下楼他不在乎，儿子失踪了他忽然摇身一变成为好父亲",
-    "tmdb_id": 1198654,
+    "short_comment": "如果说How to是John Wilson的影像脱口秀拼盘，那么Concrete就是他的第一个专场，开门见山地说，我还是会被这种粗粝又细致的观察和创意击中。在探索主题的路上捡拾一个叙事元素，并顺其自然地被它牵引到另一个陌生的神奇领域——这就是纪录片最美妙的地方。\nA线是几乎故意选择的毫无卖点的混凝土选题，B线是结束热门系列之后的创作瓶颈，最后从混凝土回归到人，是对Hallmark爱情片公式的反动。始终觉得他的幽默是一种自嘲，没有任何居高临下的傲慢。\n散淡的结构拉长到一百多分钟，确实很难时刻抓住观众的注意力，但John仍有一颗赤子之心，试图在名利场守住草根性，重新锚定创作位置，电影如实地呈现出他的挣扎。从短剧集到长片，他没能实现Nathan一般质的飞跃，但没有飞跃又何妨，每个人只能成为他自己。",
+    "tmdb_id": 1596296,
     "tmdb_rating": 6.9,
-    "poster": "posters/douban-36623663.jpg"
+    "poster": "posters/douban-37923994.jpg"
   },
   {
     "rank": "9",
@@ -8251,34 +8241,41 @@ const CHART = [
     "duration": "121分钟",
     "short_comment": "四星半。该进主竞赛的片子。导演的影像直觉太强了，特别是那个长镜头调度的单场戏，把屋顶幻作码头，恍若坠入苍绿大海，杰西是否踏入了那个像素世界？落日变成像素网格的入口，深沉的思念化作散漫、无尽的时间，丧亲之痛从未远去。",
     "tmdb_id": 1655419,
-    "tmdb_rating": 7.4,
+    "tmdb_rating": 7.308,
     "poster": "posters/douban-36159749.jpg"
   },
   {
     "rank": "10",
-    "title": "混凝土简史",
-    "douban_url": "https://movie.douban.com/subject/37923994/",
-    "subject_id": "37923994",
-    "douban_rating": 7.5,
+    "title": "阿姆鲁姆",
+    "douban_url": "https://movie.douban.com/subject/36116464/",
+    "subject_id": "36116464",
+    "douban_rating": 7.3,
     "directors": [
-      "约翰·威尔逊"
+      "法提赫·阿金"
     ],
     "actors": [
-      "迈克尔·因佩里奥利",
-      "约翰·威尔逊",
-      "蒂姆·罗宾逊",
-      "Amy Groening"
+      "贾斯珀·比勒贝克",
+      "劳拉·汤克",
+      "丽莎·哈格迈斯特",
+      "基安·克普克",
+      "拉尔斯·耶森",
+      "德特勒夫·布克",
+      "Jan Schütte",
+      "马提亚斯·施维赫夫",
+      "黛安·克鲁格",
+      "丽塔·费尔德迈尔"
     ],
     "genres": [
-      "喜剧",
-      "纪录片"
+      "剧情",
+      "历史",
+      "战争"
     ],
-    "year": "2026",
-    "region": "美国",
-    "duration": "101分钟",
-    "short_comment": "如果说How to是John Wilson的影像脱口秀拼盘，那么Concrete就是他的第一个专场，开门见山地说，我还是会被这种粗粝又细致的观察和创意击中。在探索主题的路上捡拾一个叙事元素，并顺其自然地被它牵引到另一个陌生的神奇领域——这就是纪录片最美妙的地方。\nA线是几乎故意选择的毫无卖点的混凝土选题，B线是结束热门系列之后的创作瓶颈，最后从混凝土回归到人，是对Hallmark爱情片公式的反动。始终觉得他的幽默是一种自嘲，没有任何居高临下的傲慢。\n散淡的结构拉长到一百多分钟，确实很难时刻抓住观众的注意力，但John仍有一颗赤子之心，试图在名利场守住草根性，重新锚定创作位置，电影如实地呈现出他的挣扎。从短剧集到长片，他没能实现Nathan一般质的飞跃，但没有飞跃又何妨，每个人只能成为他自己。",
-    "tmdb_id": 1596296,
-    "tmdb_rating": 7.19,
-    "poster": "posters/douban-37923994.jpg"
+    "year": "2025",
+    "region": "德国",
+    "duration": "93分钟",
+    "short_comment": "人是环境的产物吗？在整个电影的观影过程中一直忍不住试图想象主角长大后会成为什么样的人，会有怎样的信仰和价值观，但是到最后我也得不出结论。也许这不是重点。",
+    "tmdb_id": 1269644,
+    "tmdb_rating": 7.15,
+    "poster": "posters/douban-36116464.jpg"
   }
 ];
