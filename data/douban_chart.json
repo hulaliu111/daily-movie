@@ -4,7 +4,7 @@
     "title": "一切如你所见",
     "douban_url": "https://movie.douban.com/subject/38643086/",
     "subject_id": "38643086",
-    "douban_rating": 8.5,
+    "douban_rating": 8.4,
     "directors": [
       "内森·菲尔德",
       "兰斯·奥本海姆"
@@ -35,6 +35,30 @@
   },
   {
     "rank": "2",
+    "title": "附带伤亡",
+    "douban_url": "https://movie.douban.com/subject/38617828/",
+    "subject_id": "38617828",
+    "douban_rating": 8.4,
+    "directors": [
+      "尤瓦尔·亚伯拉罕",
+      "拉谢尔·瑟尔"
+    ],
+    "actors": [
+      "尤瓦尔·亚伯拉罕"
+    ],
+    "genres": [
+      "纪录片"
+    ],
+    "year": "2026",
+    "region": "英国",
+    "duration": "80分钟",
+    "short_comment": "核爆级别的影像纪录，甚至无法想象这样几乎没有延迟又钻入黑箱深处的采集是如何成为可能的。本片的存在也再次证明了后疫情与AI时代的同时兴起全非巧合，战略成为一组代码，屠杀成为远程工作，战争的记录也不再只是残骸与废墟，而是肉身的数据工程师被隐身为数字遮罩下的黑影与拟声，就连恐怖谷效应也被缝合，仅在白纸上写字时才显出人形的虚假。 NAZA的重大意义不只是其近乎重构历史遗骸般对新闻事件的即刻解剖，而是在数字时代，人类对现实的集体解离如何迫近和占领了最“现实”不过的体验：死亡。",
+    "tmdb_id": 1755291,
+    "tmdb_rating": 8.078,
+    "poster": "posters/douban-38617828.jpg"
+  },
+  {
+    "rank": "3",
     "title": "峡湾",
     "douban_url": "https://movie.douban.com/subject/37168181/",
     "subject_id": "37168181",
@@ -63,11 +87,79 @@
     "duration": "146分钟",
     "short_comment": "只能说你永远可以信任蒙吉。罗马尼亚移民家庭来到挪威小村庄定居，在这场博弈中，基督教家庭传统、移民与本土的不兼容、北欧福利体系下的文化傲慢，在辩论中一一释出，直指一个割裂而各自固守的社会现实，每个环节都有一体两面，在它们交织的过程中，矛盾便不可调和。这里的人们对雪崩习以为常，壮丽的峡湾与雪山，永远冷峻地伫立在那儿。人们遵循着内心最高标准的道德行事，却产出了满满恶意和无情审判。而蒙吉最牛逼的是，永远能在最后一刻放大招——为这样激烈矛盾最终买单的，是两个小女孩单纯热切的情感，她们的个体感受，成为整件事里最微不足道的一笔。真是令人无法不心痛。",
     "tmdb_id": 1401459,
-    "tmdb_rating": 7.332,
+    "tmdb_rating": 7.27,
     "poster": "posters/douban-37168181.jpg"
   },
   {
-    "rank": "3",
+    "rank": "4",
+    "title": "古宅老友记：巴顿庄园鬼上身",
+    "douban_url": "https://movie.douban.com/subject/37199698/",
+    "subject_id": "37199698",
+    "douban_rating": 8.6,
+    "directors": [
+      "西蒙·海琳德"
+    ],
+    "actors": [
+      "夏洛特·里奇",
+      "基尔·史密斯·拜诺",
+      "马修·贝恩顿",
+      "西蒙·法纳比",
+      "玛莎·豪-道格拉斯",
+      "吉姆·霍威克",
+      "劳伦斯·里卡德",
+      "本·威尔邦德",
+      "洛利·阿德福普",
+      "李·拜福德"
+    ],
+    "genres": [
+      "喜剧",
+      "奇幻"
+    ],
+    "year": "2026",
+    "region": "英国",
+    "duration": "97分钟",
+    "short_comment": "鬼密们最好每年都拍一部万圣节特辑！",
+    "tmdb_id": 1643567,
+    "tmdb_rating": 7.2,
+    "poster": "posters/douban-37199698.jpg"
+  },
+  {
+    "rank": "5",
+    "title": "泥面人",
+    "douban_url": "https://movie.douban.com/subject/37154591/",
+    "subject_id": "37154591",
+    "douban_rating": 7.6,
+    "directors": [
+      "詹姆斯·瓦特金斯"
+    ],
+    "actors": [
+      "汤姆·里斯·哈里斯",
+      "娜奥米·阿基",
+      "大卫·丹席克",
+      "麦克思·明格拉",
+      "埃迪·马森",
+      "南希·卡罗尔",
+      "威尔·柯班",
+      "乔舒亚·詹姆斯",
+      "克里·约翰逊",
+      "乔安娜·里贝罗"
+    ],
+    "genres": [
+      "科幻",
+      "犯罪",
+      "惊悚",
+      "恐怖"
+    ],
+    "year": "2026",
+    "region": "美国",
+    "duration": "107分钟(中国大陆)",
+    "short_comment": "看过最浪漫的body horror，爱恨到极致时骨血拆塑肉身相融的渴望竟可以被如此精准地具像化。以及Tom Harries单看脸一般，但电影动态帅得吓人，在歌舞厅人潮中心挥手时简直呼风唤雨，恍若鬼神……",
+    "tmdb_id": 1400940,
+    "tmdb_rating": 7.7,
+    "poster": "posters/douban-37154591.jpg"
+  },
+  {
+    "rank": "6",
     "title": "故土",
     "douban_url": "https://movie.douban.com/subject/37487816/",
     "subject_id": "37487816",
@@ -96,83 +188,11 @@
     "duration": "82分钟",
     "short_comment": "不在场的酷儿自绝于戛纳，静听神性的巴赫抚慰凝重的历史伤痕，此时此地此刻观看，有种言犹未尽的互文之感。帕维乌在零碎的传记中精准找到了所有应该被呈现的电影时刻，展现大师级别的决断力：Mann家史的隐秘魅力，就像是一本被徐徐翻开的摄影集，正是在那不轻易得见的、偶尔穿插的运动镜头里，无处可寻的“故土”飘落下来，化成一束闪光、一曲合唱、一缕烟丝。",
     "tmdb_id": 1437696,
-    "tmdb_rating": 7.0,
+    "tmdb_rating": 7.017,
     "poster": "posters/douban-37487816.jpg"
   },
   {
-    "rank": "4",
-    "title": "童话继姐妹",
-    "douban_url": "https://movie.douban.com/subject/37383586/",
-    "subject_id": "37383586",
-    "douban_rating": 7.7,
-    "directors": [
-      "约翰·瑞帕",
-      "祖小云"
-    ],
-    "actors": [
-      "黄阿丽",
-      "阿曼达·塞弗里德",
-      "丹尼尔·雷德克里夫",
-      "彼特·丁拉基",
-      "贝特·米德勒",
-      "许玮伦",
-      "扬·马齐诺",
-      "妮基·格拉瑟",
-      "格文多林·叶",
-      "马特·洛"
-    ],
-    "genres": [
-      "喜剧",
-      "动画",
-      "奇幻",
-      "冒险"
-    ],
-    "year": "2026",
-    "region": "美国",
-    "duration": "102分钟",
-    "short_comment": "主角这种硬妹type我很喜欢，全员异性恋但每个角色都挺讨喜的，最难绷也最有爱的是反派和保镖的关系…结尾包汉堡的时候一对给给npc共舞",
-    "tmdb_id": 1595124,
-    "tmdb_rating": 7.2,
-    "poster": "posters/douban-37383586.jpg"
-  },
-  {
-    "rank": "5",
-    "title": "多萝西",
-    "douban_url": "https://movie.douban.com/subject/38586131/",
-    "subject_id": "38586131",
-    "douban_rating": 8.0,
-    "directors": [
-      "卡尔蒂克·苏巴拉杰"
-    ],
-    "actors": [
-      "萨南斯",
-      "里希坎斯",
-      "凯瑟瑞·苏雷什",
-      "K·穆图库马尔",
-      "桑达拉拉贾",
-      "穆图潘迪",
-      "拉马钱德兰·杜拉拉杰",
-      "加贾拉杰",
-      "萨蒂亚·普雷马",
-      "吉瓦·苏布拉马尼亚姆"
-    ],
-    "genres": [
-      "剧情",
-      "动作",
-      "爱情",
-      "犯罪",
-      "冒险"
-    ],
-    "year": "2026",
-    "region": "印度",
-    "duration": "146分钟",
-    "short_comment": "最后不要突然爱上兄弟就更好了",
-    "tmdb_id": 1578079,
-    "tmdb_rating": 8.1,
-    "poster": "posters/douban-38586131.jpg"
-  },
-  {
-    "rank": "6",
+    "rank": "7",
     "title": "编个丈夫",
     "douban_url": "https://movie.douban.com/subject/36618556/",
     "subject_id": "36618556",
@@ -203,11 +223,11 @@
     "duration": "103分钟(中国大陆)",
     "short_comment": "很妙。被人看不起的大龄单身女定制了一个完美老公，幸福日子过了没几天就被嫉妒的人投来流言蜚语。这个电影最厉害的是宣发期莫名其妙跟宜家联动上了，预告片一放出来人们纷纷晒出自己的柳编家具。",
     "tmdb_id": 1195803,
-    "tmdb_rating": 7.587,
+    "tmdb_rating": 7.524,
     "poster": "posters/douban-36618556.jpg"
   },
   {
-    "rank": "7",
+    "rank": "8",
     "title": "蚊子杯：最后一役",
     "douban_url": "https://movie.douban.com/subject/37305697/",
     "subject_id": "37305697",
@@ -237,100 +257,65 @@
     "duration": "127分钟",
     "short_comment": "比起《血战钢锯岭》，这部的视角更好得还原了冲绳战役的残酷。原本觉得几位欧洲红人装美国人会很出戏，结果一上战场一时间根本分不清谁是谁…橄榄球mvp竟然是我们大普渡的！",
     "tmdb_id": 1458300,
-    "tmdb_rating": 7.458,
+    "tmdb_rating": 7.366,
     "poster": "posters/douban-37305697.jpg"
   },
   {
-    "rank": "8",
-    "title": "马斯克",
-    "douban_url": "https://movie.douban.com/subject/36404279/",
-    "subject_id": "36404279",
-    "douban_rating": 7.0,
-    "directors": [
-      "亚历克斯·吉布尼"
-    ],
-    "actors": [
-      "伊隆·马斯克",
-      "贾斯汀·威尔逊",
-      "卡拉·斯威舍",
-      "山姆·哈里斯",
-      "Samantha Power",
-      "杰弗里·辛顿",
-      "科利·多克托罗",
-      "阿什莉·圣克莱尔"
-    ],
-    "genres": [
-      "传记",
-      "历史",
-      "纪录片"
-    ],
-    "year": "2026",
-    "region": "美国",
-    "duration": "232分钟",
-    "short_comment": "马斯克告诉前女友：“他需要在内战爆发前拥有一大群孩子”   关键要素提取 美国内战！美国内战！美国内战！",
-    "tmdb_id": 1096228,
-    "tmdb_rating": 6.673,
-    "poster": "posters/douban-36404279.jpg"
-  },
-  {
     "rank": "9",
-    "title": "我的妻子哭了",
-    "douban_url": "https://movie.douban.com/subject/36950814/",
-    "subject_id": "36950814",
-    "douban_rating": 6.7,
+    "title": "地母",
+    "douban_url": "https://movie.douban.com/subject/37039108/",
+    "subject_id": "37039108",
+    "douban_rating": 7.1,
     "directors": [
-      "安格拉·夏娜莱克"
+      "张吉安"
     ],
     "actors": [
-      "弗拉基米尔·武列维奇",
-      "阿加特·博尼策",
-      "碧尔特·施诺因克",
-      "克拉拉·戈斯汀斯基",
-      "洛尔-露西尔·西蒙",
-      "托尔比约恩·比约恩松",
-      "保利娜·雷布曼"
+      "范冰冰",
+      "许恩怡",
+      "白润音",
+      "蔡宝珠",
+      "陈俐杏",
+      "罗励勤"
     ],
     "genres": [
       "剧情"
     ],
-    "year": "2026",
-    "region": "德国",
-    "duration": "93分钟",
-    "short_comment": "对话与镜头组装起来感觉在玩一些很厉害的东西#HKIFF50 Gala朗豪坊",
-    "tmdb_id": 1152312,
-    "tmdb_rating": 5.2,
-    "poster": "posters/douban-36950814.jpg"
+    "year": "2025",
+    "region": "马来西亚",
+    "duration": "129分钟",
+    "short_comment": "多么希望电影最后那一把火能冲出屏幕把台下全场耍手机的人也给我点了。受不了咯。",
+    "tmdb_id": 1367555,
+    "tmdb_rating": 8.4,
+    "poster": "posters/douban-37039108.jpg"
   },
   {
     "rank": "10",
-    "title": "狗狗的完美圣诞节",
-    "douban_url": "https://movie.douban.com/subject/37811556/",
-    "subject_id": "37811556",
-    "douban_rating": 6.7,
+    "title": "疯了！我女友是女性主义者",
+    "douban_url": "https://movie.douban.com/subject/37824195/",
+    "subject_id": "37824195",
+    "douban_rating": 6.8,
     "directors": [
-      "凯瑟琳·迈克"
+      "小林启一"
     ],
     "actors": [
-      "丹尼斯·奎德",
-      "米洛·文堤米利亚",
-      "布鲁克·莉娜·约翰逊",
-      "詹妮弗·提莉",
-      "玛丽·斯汀伯根",
-      "托马斯·哈登·丘奇",
-      "凯瑟琳·罗斯·帕金斯",
-      "丽贝卡·斯塔巴",
-      "玛丽莎·贾里特·威诺克",
-      "露西娅·莫里斯"
+      "永野芽郁",
+      "木户大圣",
+      "户塚纯贵",
+      "野波麻帆",
+      "田中壮太郎",
+      "今野浩喜",
+      "比嘉爱未",
+      "麻生祐未"
     ],
     "genres": [
       "剧情"
     ],
     "year": "2026",
-    "region": "加拿大",
-    "duration": "99分钟",
-    "short_comment": "看在狗的面子上看完了原著作者老婆的导演首秀。故事挺温馨的，但剧情就是拍脑袋，完全不讲道理。导演自己可能也不做家务吧，能搞出这么一个对男人和女人都刻板偏见的困境闹剧。不过圣诞时刻的加拿大街景和溜冰场，就是有治愈的魔力。",
-    "tmdb_id": 1570488,
-    "tmdb_rating": 6.975,
-    "poster": "posters/douban-37811556.jpg"
+    "region": "日本",
+    "duration": "97分钟",
+    "short_comment": "虽然纯喊口号，但喊了总比不喊强，总有人会第一次知道这些",
+    "tmdb_id": 1591961,
+    "tmdb_rating": 6.406,
+    "poster": "posters/douban-37824195.jpg"
   }
 ]
